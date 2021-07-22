@@ -1,0 +1,158 @@
+
+<table>
+
+	<thead>
+		<tr>
+			<th>Attribute</th>
+			<th>Description</th>
+		</tr>
+	</thead>
+	<tbody>
+
+		<tr>
+			<td>
+				<p>file-browser</p>
+			</td>
+
+			<td>
+				<p>Optional: used to provide non-admin users access to
+					production filesystems. One or more disks can be created; each will
+					appear on the landing page. The host launched will be the first
+					listed in the specified cluster. Active Directory - or any ldap
+					store - is used to define a group, and manage users</p> "file-browser":
+				{ "dataDisk": { "group": "csapwebapp", "folder": "/data", "cluster":
+				"dev-mongocluster-1" } },
+
+			</td>
+		</tr>
+		<tr>
+			<td><p>maxJmxCollectionMs</p></td>
+			<td><p>Time per service for collecting JMX metrics. If not
+					specified, default is 3000</p></td>
+		</tr>
+		<tr>
+			<td><p>loadBalanceVmFilter</p></td>
+			<td><p>Enables VMs to be excluded from loadbalancer. Useful
+					for deployment pretests, etc.</p></td>
+		</tr>
+		<tr>
+			<td><p>mavenCommand</p></td>
+			<td><p>Enables setting of the default maven command used
+					when building services</p></td>
+		</tr>
+		<tr>
+			<td><p>operatorNotifications</p></td>
+			<td><p>primarily used by AuditService, will send email if
+					caches get out of sync for any reason</p></td>
+		</tr>
+		<tr>
+			<td><p>newsItems</p></td>
+			<td><p>login message on UI</p></td>
+		</tr>
+		<tr>
+			<td><p>numberWorkerThreads</p></td>
+			<td><p>deployment manager (admin) concurrent connections
+					when polling node agents (CsAgent)</p></td>
+		</tr>
+		<tr>
+			<td><p>portRange - start/end</p></td>
+			<td><p>Defaults to 8200/9000. Each tomcat instance uses
+					blocks of 10, eg. 8250 to 8259</p></td>
+		</tr>
+		<tr>
+			<td><p>lsofIntervalMins</p></td>
+			<td><p>executes linux command (lsof) to count the number of
+					open files for services. Defaults to every 7 minutes, set to 0 to
+					disable. Note this command may cause short cpu spikes</p></td>
+		</tr>
+		<tr>
+			<td><p>duIntervalMins</p></td>
+			<td><p>executes linux command (du) to calculate disk space
+					for services. Defaults to every 5 minutes, set to 0 to disable.
+					Note this command may cause short cpu spikes</p></td>
+		</tr>
+
+		<tr>
+			<td><p>lbUrl</p></td>
+			<td><p>passed as a env var to every service to avoid
+					hardcoding LB entries.</p></td>
+		</tr>
+		<tr>
+			<td><p>consoleHistoryUi</p></td>
+			<td><p>url to launch when history button is pressed on UI</p></td>
+		</tr>
+		<tr>
+			<td><p>autoRestartHttpdOnClusterReload</p></td>
+			<td><p>VERY large clusters might wish to disable, and
+					manually ripple their httpd to avoid router timeouts.</p>
+				<ol>
+					<li>router lb termintates on httpd ports. If httpd restart is
+						triggered on both sides, and takes extended time, router will mark
+						both sides as NA until next interval (30s).</li>
+				</ol></td>
+		</tr>
+		<tr>
+			<td><p>useSmartLogger</p></td>
+			<td><p>historical, no recommended to be enabled</p></td>
+		</tr>
+		<tr>
+			<td><p>useCsapAudit</p></td>
+			<td><p>
+					<strong>url</strong> of AuditService, alternately disabled by <strong>no</strong>.
+					LB will be added in case of relative url. strongly recommended, all
+					agent activity is logged via Audit Service. To dis
+				</p></td>
+		</tr>
+		<tr>
+			<td><p>launchUrls</p></td>
+			<td><p>test lbs when launching a service from web console</p></td>
+		</tr>
+		<tr>
+			<td><p>useCsapMetrics</p></td>
+			<td><p>strongly recommended, all agent activity is logged
+					via Audit Service.</p></td>
+		</tr>
+		<tr>
+			<td><p>metricsCollectionInSeconds</p></td>
+			<td><p>collection targets and respective collection
+					intervals</p>
+				<ol>
+					<li>Changes to this attribute require a node agent (CsAgent)
+						restart</li>
+					<li>maxDaysToStore how many days to store. Use AuditService to
+						view size of daily collections to determine required diskspace</li>
+					<li>processDumps used to dump ps output to CsAgent folder when
+						memory drops below configured interval. <a class="confluence-link"
+						href="/display/SFAECSAP/Process+Auditing"
+						data-linked-resource-id="3579840" data-linked-resource-version="1"
+						data-linked-resource-type="page"
+						data-linked-resource-default-alias="Process Auditing"
+						data-base-url="https://wiki.cisco.com">Process Auditing</a>
+					</li>
+				</ol></td>
+		</tr>
+		<tr>
+			<td><p>monitorDefaults</p></td>
+			<td><p>
+					refer to: <a class="confluence-link"
+						href="/display/SFAECSAP/CS-AP+Monitoring"
+						data-linked-resource-id="3579846" data-linked-resource-version="6"
+						data-linked-resource-type="page"
+						data-linked-resource-default-alias="CS-AP Monitoring"
+						data-base-url="https://wiki.cisco.com">CS-AP Monitoring</a>
+				</p></td>
+		</tr>
+		<tr>
+			<td><p>metricsPublication</p></td>
+			<td><p>publish CSAP health status. Supports csap call home
+					and nagios</p></td>
+		</tr>
+		<tr>
+			<td><p>metricsCollection/uploadIntervalsInHours</p></td>
+			<td><p>Optional: defaults to 0.5 (30 minutes) for
+					collections &lt; 5 minute intervals, and 24 hours for anything
+					else.</p></td>
+		</tr>
+	</tbody>
+</table>
+

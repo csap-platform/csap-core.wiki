@@ -1,0 +1,83 @@
+
+
+
+<!-- ============================================================  -->
+<!-- ============    Release            =========================  -->
+<!-- ============================================================  -->
+
+
+
+
+***
+### CSAP  21.06 - Fork Merge
+***
+
+### Artifacts:
+installer: csap-host-21.06.zip
+components:  csap-core-service:21.06:jar
+
+### Summary
+- Original repos renamed v0 due to scope of merge
+
+
+
+<!-- ============================================================  -->
+<!-- ============    Release            =========================  -->
+<!-- ============================================================  -->
+
+
+***
+### October 2017  Initial Commit
+***
+
+* initial github release
+* **Artifacts:**  org.csap:csap-core-service:6.0.0.7:jar, org.csap:csap-package-linux:1.0.1:zip, 
+	org.csap:csap-package-java:1.0.1:zip org.csap:csap-package-tomcat:1.0.1:zip
+
+Installation notes: 
+
+1. Update environment variables:
+- update CsAgent service definition using the 
+[Service Editor](https://github.com/csap-platform/csap-core/wiki/Service-Settings)
+**Replace XXX with the company name**
+```
+{
+	"hostUrlPattern": "http://CSAP_HOST.XXX.com:8011/CsAgent",
+	"mailServer": "outbound.XXX.com",
+	"csapDockerRepository": "containers.XXX.com/USER"
+}
+```
+- update host variable`toolsServer=csaptools.yourcompany.com` using 
+[CSAP File Manger](https://github.com/csap-platform/csap-core/wiki/Host-Portal#file-manager)
+to save and then sync the file to other hosts.
+	- /etc/bashrc is used for 
+	- .cafEnv for non root installs
+
+
+2. Deployment must be as follows when migrating from pre 6.x:
+- deploy agent **do not kill/clean**
+- deploy linux **start option checked**
+	- verify linux package is on all hosts using 
+	[csap shell command](https://github.com/csap-platform/csap-core/wiki/Host-Portal#command-runner): 
+	`ls -l $STAGING/csap-packages`
+- kill/clean agent
+- deploy admin, start
+- deploy java
+
+
+### csap-starter
+* [csap-starter 1.5.7](https://github.com/csap-platform/csap-starter/wiki)
+
+
+### Install
+* support for docker image
+
+
+
+
+
+<!-- ============================================================  -->
+<!-- ============    Release            =========================  -->
+<!-- ============================================================  -->
+
+
