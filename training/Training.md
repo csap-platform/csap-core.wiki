@@ -49,6 +49,24 @@ Management Portal Demo
 <a href="https://www.youtube.com/watch?v=akF-mSgffr8">https://www.youtube.com/watch?v=akF-mSgffr8</a>
 </td>
 
+
+
+<!-- ============================================================  -->
+<tr valign=top><td>
+Host Install
+- default definition
+- single node kubernetes cluster
+- csap autoplay
+</td>
+    
+<td>
+18 min
+</td>
+
+<td>
+<a href="https://www.youtube.com/watch?v=wqWnfyandyg">https://www.youtube.com/watch?v=wqWnfyandyg</a>
+</td>
+
 </tr>
 
 </table>
