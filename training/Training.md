@@ -46,7 +46,7 @@ Management Portal Demo
 </td>
 
 <td>
-<a href="https://www.youtube.com/watch?v=ZiEJCOL1JUU">https://www.youtube.com/watch?v=ZiEJCOL1JUU</a>
+<a href="https://www.youtube.com/watch?v=akF-mSgffr8">https://www.youtube.com/watch?v=akF-mSgffr8</a>
 </td>
 
 </tr>
