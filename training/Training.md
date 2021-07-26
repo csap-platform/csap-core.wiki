@@ -42,7 +42,7 @@ Management Portal Demo
 </td>
     
 <td>
-18 min
+26 min
 </td>
 
 <td>
@@ -60,7 +60,7 @@ Host Install
 </td>
     
 <td>
-18 min
+14 min
 </td>
 
 <td>
