@@ -4,7 +4,7 @@
 
 ### CSAP Repos
 
-Installer: csap-host-xx.zip
+Get the Installer ( **csap-host-xx.zip**  ) from either:
 
 - Check out all of the CSAP git repositories - and perform builds (optionally add jenkins jobs).
 - copy from an existing host
