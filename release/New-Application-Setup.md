@@ -4,7 +4,10 @@
 
 ### CSAP Repos
 
-Check out all of the CSAP fit repos - and perform builds (optionally add jenkins jobs).
+Installer: csap-host-xx.zip
+
+- Check out all of the CSAP git repositories - and perform builds (optionally add jenkins jobs).
+- copy from an existing host
 
 
 
