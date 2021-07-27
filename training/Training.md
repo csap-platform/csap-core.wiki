@@ -51,6 +51,23 @@ Management Portal Demo
 
 
 
+
+
+<!-- ============================================================  -->
+<tr valign=top><td>
+CSAP Service Alerts: Troubleshooting and Resolution
+</td>
+    
+<td>
+8min
+</td>
+
+<td>
+<a href="https://www.youtube.com/watch?v=vk5r96aDQ6U">https://www.youtube.com/watch?v=vk5r96aDQ6U</a>
+</td>
+
+
+
 <!-- ============================================================  -->
 <tr valign=top><td>
 Host Install
