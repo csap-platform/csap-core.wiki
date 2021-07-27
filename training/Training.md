@@ -64,7 +64,7 @@ Host Install
 </td>
 
 <td>
-<a href="https://www.youtube.com/watch?v=wqWnfyandyg">https://www.youtube.com/watch?v=wqWnfyandyg</a>
+<a href="https://www.youtube.com/watch?v=96Tw6_7_Z7Q">https://www.youtube.com/watch?v=96Tw6_7_Z7Q</a>
 </td>
 
 </tr>
