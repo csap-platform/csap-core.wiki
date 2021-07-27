@@ -79,7 +79,7 @@ Multi Host Install/Upgrade
 </td>
     
 <td>
-8 min
+11 min
 </td>
 
 <td>
