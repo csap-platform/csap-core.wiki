@@ -69,4 +69,23 @@ Host Install
 
 </tr>
 
+
+
+<!-- ============================================================  -->
+<tr valign=top><td>
+Multi Host Install/Upgrade
+- existing definition, multiple projects, multiple kubernetes clusters
+- CSAP apis to retrieve definition and select hosts
+</td>
+    
+<td>
+8 min
+</td>
+
+<td>
+<a href="https://www.youtube.com/watch?v=-zQ_1GYcSLk">https://www.youtube.com/watch?v=-zQ_1GYcSLk</a>
+</td>
+
+</tr>
+
 </table>
