@@ -19,27 +19,33 @@ The Application Definition is used to group related services together for common
 
 Key aspects of a CSAP Application Definition:
 
-- **/definition**: root folder containing all application configuration. (stored in git or similar)
+- csap-platform/definition/**_*_**: 
+	- root folder containing all application configuration. (stored in git)
 
-- **/definition/*.json**: 
+- csap-platform/definition/**_*.json_**:
 	- while text editing is supported, use of the [[Application Editor|Application Portal#application-editor]] is strongly encouraged
     - Application.json is the primary definition file used to define lifecycles, hosts, services, and associated configuration. Application.json also includes defintion of Application wide configuration - such as landing page meters, trends, collection settings, ...
     - Release Package Files (*.json): large applications may optionally be subdivide into multiple definition files  into Release Packages. Hosts cannot be shared across release packages.
     - *-release.json: Optional - use jenkins or other automation to define the service version use as the default when deploying (UI or API)
     - Clustering: service instances are assigned to 1 or more hosts (refer to Domain Model). The CSAP Httpd Package further elaborates on http routing configuration.
 
-- **/definition/scripts/***: application specific scripts can be selected via the CSAP Command Runner template browser 
+- csap-platform/definition/***application-company.yml***: 
+	- application wide configuration settings, including security, mail-server, etc
 
-- **/definition/resources/<serviceName>/resources/<environment>/***: 
+- csap-platform/definition/scripts/**_*_**: 
+	- application specific scripts can be selected via the CSAP Command Runner template browser 
+
+- csap-platform/definition/resources/**_serviceName_**/resources/**_environment_**/**_*_**: 
 	- optional files that will be copied to the service working directory after the service has been extracted,
 	but before it has been started.
 	- spring boot services - any file in with matching environment name - or **common** - will be copied if the host is in the
 	matching lifecycle.`
     
-- **/definition/resources/settings.xml**: maven setup, including configuring repositories,etc
+- csap-platform/definition/resources/**_settings.xml_**: 
+	- maven setup, including configuring repositories,etc
 
 ***
-### Guidelines 
+#### Guidelines 
 ***
 * Review application changes with tech lead and architect prior to implementing CSAP definition or infrastructure request
 * Update CSAP Application definition (application.json) in dev. Then propagate changes to other lifecycles after testing & soak.
