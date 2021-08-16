@@ -696,7 +696,7 @@ Environments can be further customized as desired: landing page trends and real 
 <td>
 
 ### CSAP Service Live Integration
-* available as part of [csap-starter jar](https://github.com/csap-platform/csap-starter/wiki), [[CsapMicroMeter]] provides fine grained health metrics on demand at user defined intervals
+* available as part of the csap-starter.jar, [[CsapMicroMeter]] provides fine grained health metrics on demand at user defined intervals
 * application console collects defined set of metrics from every service instance (default 30s intervals)
 </td></tr>
 
