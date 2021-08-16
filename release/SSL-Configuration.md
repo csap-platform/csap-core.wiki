@@ -3,7 +3,7 @@
 References: [[Application Definition]]
 
 ***
-### CSAP SSL configuration
+#### CSAP SSL configuration
 ***
 
 1. Stored in the application-company.yml in the [[Application Definition]]. 
@@ -26,16 +26,29 @@ csap:
 
 
 ***
-### Self signed configuration
+#### Self signed configuration
 ***
 
-1. update csap yaml ssl section: `self-signed: true`
-2. create a cert:
+1. create a cert (see below)
+1. copy csap.p12 to $csapDefinitionResources
+1. update csap yaml ssl section: `self-signed: true` and `keystore-file: file:/opt/csap/csap-platform/definition/resources/csap.p12`
+1. restart csap-agent instances
+1. restart csap-admin instances
+1. restart csap-httpd instances
+
+
 ```shell
 #
 # csap has a convenience shell function
 #
 
 make_keystore "my-company.com" "my-password"
+
+#
+# csap.p12 is created in current folder
+#
+cp csap.p12 $csapDefinitionResources
+
+
 
 ```
