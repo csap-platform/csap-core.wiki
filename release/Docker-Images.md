@@ -21,7 +21,7 @@ References: [[New Application Setup]], [[Install Notes]]
 ***
 
 The demo image entrypoint will first run the install, then starts the agent on port 9011 with the agent host portal accessible.
-9021 is optionally exported and maps to 7011 in the container (default port for csasp-verify-service).
+9021 is optionally exported (default port for csasp-verify-service).
 
 ```shell
 #!/bin/bash
