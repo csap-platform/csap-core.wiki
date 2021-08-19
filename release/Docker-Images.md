@@ -29,7 +29,7 @@ The demo image entrypoint will first run the install, then starts the agent on p
 mkdir install;
 docker run \
 	--rm \
-	--port=9011:9011 --port=9021:9021 \
+	--port=9011:9011 --port=9013:9013 --port=9021:9021 \
 	--env csapFqdn=$(hostname --long) \
 	csapplatform/csap:demo
 
