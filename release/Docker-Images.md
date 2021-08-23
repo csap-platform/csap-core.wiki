@@ -10,6 +10,7 @@ References: [[New Application Setup]], [[Install Notes]]
 
 * [csapplatform/csap:demo](#demo-image)
 * [csapplatform/csap:installer](#installer-image)
+* [csapplatform/csap:mongo](#mongo-image)
 
 
 
@@ -34,6 +35,11 @@ docker run \
 	csapplatform/csap:demo
 
 ```
+
+
+
+
+
 
 ***
 #### Installer Image
@@ -67,3 +73,9 @@ installer/install.sh -noPrompt \
 
 ```
 
+
+***
+#### Mongo Image
+***
+
+Extends mongo image with schema creation for [CSAP Events Service](https://github.com/csap-platform/csap-event-services/wiki) (stores metrics and user events)
