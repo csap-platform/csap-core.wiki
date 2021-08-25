@@ -8,9 +8,10 @@ References: [[New Application Setup]], [[Install Notes]]
 
 #### Images:
 
-* [csapplatform/csap:demo](#demo-image)
-* [csapplatform/csap:installer](#installer-image)
-* [csapplatform/csap:mongo](#mongo-image)
+* [csapplatform/demo](#demo-image)
+* [csapplatform/installer](#installer-image)
+* [csapplatform/mongo](#mongo-image)
+* [csapplatform/mongo](#ldap-server-image)
 
 
 
@@ -22,7 +23,7 @@ References: [[New Application Setup]], [[Install Notes]]
 ***
 
 The demo image entrypoint will first run the install, then starts the agent on port 9011 with the agent host portal accessible.
-9021 is optionally exported (default port for csasp-verify-service).
+9021 is optionally exported (default port for csap-verify-service).
 
 ```shell
 #!/bin/bash
@@ -79,3 +80,26 @@ installer/install.sh -noPrompt \
 ***
 
 Extends mongo image with schema creation for [CSAP Events Service](https://github.com/csap-platform/csap-event-services/wiki) (stores metrics and user events)
+
+
+
+
+
+
+***
+#### Ldap Server Image
+***
+
+Extends https://github.com/bitnami/bitnami-docker-openldap with schema creation for verifying LDAP integration
+
+
+
+
+
+
+
+
+
+
+
+
