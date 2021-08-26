@@ -11,7 +11,7 @@ References: [[New Application Setup]], [[Install Notes]]
 * [csapplatform/demo](#demo-image)
 * [csapplatform/installer](#installer-image)
 * [csapplatform/mongo](#mongo-image)
-* [csapplatform/mongo](#ldap-server-image)
+* [csapplatform/ldap](#ldap-server-image)
 
 
 
