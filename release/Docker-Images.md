@@ -28,11 +28,12 @@ The demo image entrypoint will first run the install, then starts the agent on p
 ```shell
 #!/bin/bash
 
-mkdir install;
+echo default credentials: csap / csap
+
 docker run \
 	--rm --detach \
 	--name csap-demo \
-	--port=9011:9011 --port=9013:9013 --port=9021:9021 \
+	--publish 9011:9011 --publish 9013:9013 --publish 9021:9021 \
 	--env dockerHostFqdn=$(hostname --long) \
 	csapplatform/demo:latest
 
