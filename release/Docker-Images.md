@@ -31,6 +31,7 @@ The demo image entrypoint will first run the install, then starts the agent on p
 mkdir install;
 docker run \
 	--rm --detach \
+	--name csap-demo \
 	--port=9011:9011 --port=9013:9013 --port=9021:9021 \
 	--env dockerHostFqdn=$(hostname --long) \
 	csapplatform/demo:latest
@@ -54,6 +55,7 @@ Run the commands shown below; after extracting the csap-host.zip, refer to [[Ins
 mkdir install;
 docker run \
 	--rm --detach \
+	--name csap-installer \
 	--volume=$(pwd)/install:/transfer \
 	csapplatform/installer 
 	
@@ -99,16 +101,18 @@ Extends https://github.com/bitnami/bitnami-docker-openldap with schema creation 
 #  web user: admin/admin
 docker run \
 	--rm --detach \
-	-name=ldap-server \
+	--name ldap-server \
 	--publish 389:1389 \
 	csapplatform/ldap-server
+
 
 # optional: a ldap web app client for verifying the above
 #  ldap admin: cn=admin,dc=example,dc=org, pass: admin
 
+
 docker run \
 	--rm --detach \
-	-name=ldap-ui \
+	--name ldap-ui \
 	--publish 8080:80 \
 	--env PHPLDAPADMIN_LDAP_HOSTS=$(hostname --long)  \
 	--env PHPLDAPADMIN_HTTPS=false \
