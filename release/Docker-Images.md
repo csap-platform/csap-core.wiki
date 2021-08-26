@@ -30,10 +30,10 @@ The demo image entrypoint will first run the install, then starts the agent on p
 
 mkdir install;
 docker run \
-	--rm \
+	--rm --detach \
 	--port=9011:9011 --port=9013:9013 --port=9021:9021 \
-	--env csapFqdn=$(hostname --long) \
-	csapplatform/csap:demo
+	--env dockerHostFqdn=$(hostname --long) \
+	csapplatform/demo:latest
 
 ```
 
@@ -53,14 +53,14 @@ Run the commands shown below; after extracting the csap-host.zip, refer to [[Ins
 
 mkdir install;
 docker run \
-	--rm \
+	--rm --detach \
 	--volume=$(pwd)/install:/transfer \
-	csapplatform/csap:installer 
+	csapplatform/installer 
 	
 #
 # run new application commands to extract installer
 #
-yum --assumeyes install wget unzip ; systemctl restart chronyd.service
+yum --assumeyes install wget unzip 
 unzip  -j csap-host-*.zip csap-platform/packages/csap-package-linux.zip &&  unzip -qq csap-package-linux.zip installer/*
 
 #
@@ -92,6 +92,29 @@ Extends mongo image with schema creation for [CSAP Events Service](https://githu
 
 Extends https://github.com/bitnami/bitnami-docker-openldap with schema creation for verifying LDAP integration
 
+```shell
+#!/bin/bash
+
+# start the demo server
+#  web user: admin/admin
+docker run \
+	--rm --detach \
+	-name=ldap-server \
+	--publish 389:1389 \
+	csapplatform/ldap-server
+
+# optional: a ldap web app client for verifying the above
+#  ldap admin: cn=admin,dc=example,dc=org, pass: admin
+
+docker run \
+	--rm --detach \
+	-name=ldap-ui \
+	--publish 8080:80 \
+	--env PHPLDAPADMIN_LDAP_HOSTS=$(hostname --long)  \
+	--env PHPLDAPADMIN_HTTPS=false \
+	osixia/phpldapadmin:latest
+
+```
 
 
 
