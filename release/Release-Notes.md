@@ -9,13 +9,17 @@
 
 
 ***
-### CSAP  21.08 - Fork Merge
+### CSAP  21.08
 ***
 
+<a href="release/images/container-logs.png"> 
+	<img src="release/images/container-logs.png" width="300" align="right" /> 
+</a>
+
 ### Artifacts:
-installer: csap-host-21.08.zip
-components:  csap-core-service:21.08:jar
-available from: [[Docker Images]]
+- installer: csap-host-21.08.zip
+- components:  csap-core-service:21.08:jar
+- available from: [[Docker Images]]
 
 ### Summary
 
