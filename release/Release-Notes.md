@@ -9,7 +9,38 @@
 
 
 ***
-### CSAP  21.06 - Fork Merge
+### CSAP  21.08 - Fork Merge
+***
+
+### Artifacts:
+installer: csap-host-21.08.zip
+components:  csap-core-service:21.08:jar
+available from: [[Docker Images]]
+
+### Summary
+
+- [[ SSL Configuration ]] 
+  - support self signed certs
+  - support concurrent http and https
+  
+- Kubernertes View Transitions
+  - highlights kubernetes status (started, metrics available)
+- Container log integration on host explorer
+
+
+
+
+<!-- ============================================================  -->
+<!-- ============    Release            =========================  -->
+<!-- ============================================================  -->
+
+
+### Dependencies
+- kubernetes 1.21.04:  https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.21.md
+- springboot 2.5.4: https://spring.io/blog/2021/08/19/spring-boot-2-5-4-available-now
+
+***
+### CSAP  21.06 - OSS Contribution
 ***
 
 ### Artifacts:
@@ -17,7 +48,8 @@ installer: csap-host-21.06.zip
 components:  csap-core-service:21.06:jar
 
 ### Summary
-- Original repos renamed v0 due to scope of merge
+- Kubernetes integration
+- multitab ui
 
 
 
