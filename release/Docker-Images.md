@@ -3,7 +3,7 @@ References: [[New Application Setup]], [[Install Notes]]
 # Repository
 
 #### Location: 
-  * [https://hub.docker.com/r/csapplatform/csap](https://hub.docker.com/r/csapplatform/csap)
+  * [https://hub.docker.com/r/csapplatform](https://hub.docker.com/r/csapplatform)
 
 
 #### Images:

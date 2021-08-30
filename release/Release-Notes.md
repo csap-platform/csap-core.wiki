@@ -27,7 +27,7 @@
   - support self signed certs
   - support concurrent http and https
   
-- Kubernertes View Transitions
+- Kubernetes View Transitions
   - highlights kubernetes status (started, metrics available)
 - Container log integration on host explorer
 
