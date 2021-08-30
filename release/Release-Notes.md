@@ -13,7 +13,7 @@
 ***
 
 <a href="release/images/container-logs.png"> 
-	<img src="release/images/container-logs.png" width="300" align="right" /> 
+	<img src="release/images/container-logs.png" width="400" align="right" /> 
 </a>
 
 ### Artifacts:
