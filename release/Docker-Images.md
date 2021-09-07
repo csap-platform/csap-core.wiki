@@ -41,7 +41,10 @@ docker run \
 	csapplatform/demo:latest
 	
 	
-
+#
+# optional for host docker: --pid=host --volume /var/run/docker.sock:/var/run/docker.sock \
+# warning: this does a chmod 777 /var/run/docker.sock; post shutdown do: sudo chmod 770 /var/run/docker.sock
+#
 ```
 
 
