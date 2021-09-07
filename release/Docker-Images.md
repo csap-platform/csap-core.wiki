@@ -30,12 +30,17 @@ The demo image entrypoint will first run the install, then starts the agent on p
 
 echo default credentials: csap / csap
 
+myHostName=$(hostname --long) ;
+if [ $? != 0 ]; then echo assuming osx ; myHostName=$(hostname -f) ; fi ;
+
 docker run \
-	--rm --detach \
+	--rm \
 	--name csap-demo \
 	--publish 9011:9011 --publish 9013:9013 --publish 9021:9021  --publish 9023:9023 \
-	--env dockerHostFqdn=$(hostname --long) \
+	--env dockerHostFqdn=$myHostName \
 	csapplatform/demo:latest
+	
+	
 
 ```
 
@@ -55,7 +60,7 @@ Run the commands shown below; after extracting the csap-host.zip, refer to [[Ins
 
 mkdir install;
 docker run \
-	--rm --detach \
+	--rm \
 	--name csap-installer \
 	--volume=$(pwd)/install:/transfer \
 	csapplatform/installer 
