@@ -26,7 +26,7 @@ The [[Docker Images]] includes a fully encapsulated image csapplatform/demo. The
 
 
 ***
-#### Overview
+#### Install Steps
 ***
 
 New csap application workflow:
@@ -36,7 +36,7 @@ New csap application workflow:
 * Using CSAP editor: add clusters, and hosts incrementally - checking into git frequently
 * Optional: add CSAP Events Setup
 
-For complete install parameters,  refer to the Sensus Full Installation Guide .
+
 
 
 
