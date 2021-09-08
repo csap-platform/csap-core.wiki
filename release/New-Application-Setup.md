@@ -13,7 +13,7 @@ Alternately - check out all of the CSAP git repositories - and perform builds us
 
 
 ***
-#### Initial local host install
+#### First host install
 ***
 
 The [[Docker Images]] includes a fully encapsulated image csapplatform/demo. The image includes a fully enabled [[Host Portal]] complete with the ability to edit files, run scripts, etc. It can be used to perform the install of either:
