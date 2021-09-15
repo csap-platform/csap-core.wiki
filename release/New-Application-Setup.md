@@ -45,7 +45,7 @@ New csap application workflow:
 #### Host Configuration
 ***
 
-- latest centos or redhat
+- latest supported linux listed here: [[VirtualBox]]
   - depending on application needs, general purpose: 16 cpu cores, 32gb memory
 
 - disk: /var (10g), /var/lib/docker(ext4 - 70g) , /var/lib/kubelet(ext4 - 30g), /opt(ext4 - 25g)
