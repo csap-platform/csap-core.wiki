@@ -433,6 +433,9 @@ the variable will ALSO be passed as an environment variable: eg. $$some-test wil
 ##### Service Jobs
 ---
 
+
+[<img src="definition/images/service-jobs.png" width="300" align="right"/>](definition/images/service-jobs.png)
+
 Service Jobs enable teams to associate services with domain specific maintenance activities. Jobs may be invoked on demand, or scheduled. Job types include:
 - scripts: optionally parameterized, scripts can be used to invoke clis, include docker, csap, kubectl, curl, etc.
 - logrotation: one or more policies to rotate logs, ref. https://linux.die.net/man/8/logrotate policys can be defined and will be checked hourly for invokation
