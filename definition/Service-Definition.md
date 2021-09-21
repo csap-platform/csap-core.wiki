@@ -8,11 +8,13 @@
 
 ### Contents:
 
-* [ Template Variables ](#csap-provided-template-variables): used in service definitions to reference other definition attributes
+* [ Template Variables ](#template-variables): used in service definitions to reference other definition attributes
 
 * [ Runtime Variables ](#runtime-variables): used when running service jobs, include csap-api.sh package scripts
 
 * [ Application Variables ](#application-variables): custom variables defined by application
+
+* [ Service Jobs ](#service-jobs): custom variables defined by application
 
 
 
@@ -35,14 +37,22 @@ Service templates provide a fully extensible set of deployment targets. Out of t
 * OS
 * Java JEE - both SpringBoot and Tomcat
 
-### Typical workflow:
+
+---
+##### Typical workflow
+---
+
 
 * a service definition is updated - usually only in the dev environment
 * definition changes are checked into  git - and become active in the dev environment
 * definition changes are loaded into other environments
   * depending on the nature of the change - services may need to be restarted. eg. if parameters are changed
 
-### Service Customization
+
+---
+##### Service Customization
+---
+
 
 Service definitions are shared across all environments and deployments. Specific service instances may be customized using:
 
@@ -51,7 +61,9 @@ Service definitions are shared across all environments and deployments. Specific
 * Service Definition Files:  named csap-service.json, they can be placed into the propery folder of the application definition, selectively overriding settings in the definition
 
 
-### Service Editor
+---
+##### Service Editor
+---
 
 The CSAP Service editor enables rapid creation of service templates used for full environment management. Key items include:
 
@@ -188,8 +200,11 @@ edit directly of any of the above
 
 
 
- 
-### Runtime Variables
+
+---
+##### Runtime Variables
+---
+
 
 The following sources are used to seed the OS environment variables. They can be used in service jobs, and are set when starting/stopping services. They are shown in order of precedence (the last line will overwrite the first).
 
@@ -273,8 +288,10 @@ A specific variable for only the selected service
 
 
 
- 
-### Template Variables: $$
+
+---
+##### Template Variables
+---
 
 A key feature of the service definition is the ability to define and use attribute references. The variables may also be used in kubernetes specifications (will be updated during deployment). There are two distinct classes:
 * template only variables provided by csap
@@ -401,7 +418,9 @@ resolves to kubernetes endpoints. Note that pod-ip will only be resolvable on ku
 
 
 
-#### Application Variables
+---
+##### Application Variables
+---
 
 $$your-name:
 
@@ -410,10 +429,32 @@ the variable will ALSO be passed as an environment variable: eg. $$some-test wil
 
 
 
+---
+##### Service Jobs
+---
 
-
-
-
+Service Jobs enable teams to associate services with domain specific maintenance activities. Jobs may be invoked on demand, or scheduled. Job types include:
+- scripts: optionally parameterized, scripts can be used to invoke clis, include docker, csap, kubectl, curl, etc.
+- logrotation: one or more policies to rotate logs, ref. https://linux.die.net/man/8/logrotate policys can be defined and will be checked hourly for invokation
+- diskCleanUp: one or more policies to remove files/folder
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  
 
  
