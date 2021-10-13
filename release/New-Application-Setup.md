@@ -1,3 +1,12 @@
+#### Contents:
+
+* [Distribution](#csap-distribution)
+* [Initial Host](#first-host-install)
+* [Install](#install-steps)
+* [Host Setup](#host-configuration)
+* [Prerequisites](#prerequisites)
+* [Network ACLS](#network-acls)
+
 
 
 ***
@@ -53,6 +62,9 @@ New csap application workflow:
 - xfs usage note (kubernetes&docker)
   - to use xfs, use:  mkfs.xfs -n ftype=1 ; refer to required configuration: https://docs.docker.com/storage/storagedriver/overlayfs-driver/
 
+
+
+
 ***
 #### Prerequisites
 ***
@@ -62,18 +74,21 @@ New csap application workflow:
 	* Use of hosted or private supported: https://bitbucket.org/sensusanalytics-dev/nm-devops.git  
 	* LDAP configuration:
 		* url: ldap://ldap.davis.sensus.lab:389, directory-dn: search:uid={0}, search-user: ou=People,dc=flexnet,dc=net,search-groups: ou=Groups,dc=flexnet,dc=net
-* * yum repos: docker and kuberetes default to using public internet repositories. Recommend: add local internal repostories.
+	* yum repos: docker and kuberetes default to using public internet repositories. Recommend: add local internal repostories.
 * Root install access:
-* * while csap runs as non root, install access is required for docker, kubernetes, etc. Installation logs detail 100% of changes.
+	* while csap runs as non root, install access is required for docker, kubernetes, etc. Installation logs detail 100% of changes.
+	* $(hostname --long) != $(hostname --short) : hostname should be configured to be a resolvable entry
 
-* * $(hostname --long) != $(hostname --short) : hostname should be configured to be a resolvable entry
-*
-* Network ACLS:
-* * csap agent: 8011; admin portal: 8021; webserver 8080; csap test app: 7011
-* * ingess controller: 30080 for , and kubernetes api 8014
-* * additional application urls
 
-* * Verification steps.
+***
+#### Network ACLS
+***
+* csap agent: 8011; admin portal: 8021; webserver 80/8080;
+	* [[SSL Configuration]]: 8013 8023 443,8082 
+* ingess controller: 30080 for , and kubernetes api 8014
+* additional application urls
+
+
 
 
 
