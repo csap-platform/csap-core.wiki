@@ -5,7 +5,7 @@
 * [Install](#install-steps)
 * [Host Setup](#host-configuration)
 * [Prerequisites](#prerequisites)
-* [Network ACLS](#network-acls)
+* [Network Security](#network-security)
 
 
 
@@ -81,12 +81,14 @@ New csap application workflow:
 
 
 ***
-#### Network ACLS
+#### Network Security
 ***
+Typical configuration for management/operations team access:
 * csap agent: 8011; admin portal: 8021; webserver 80/8080;
-	* [[SSL Configuration]]: 8013 8023 443,8082 
-* ingess controller: 30080 for , and kubernetes api 8014
-* additional application urls
+	* [[SSL Configuration]]: 8013 8023 443/8082
+	
+
+
 
 
 
