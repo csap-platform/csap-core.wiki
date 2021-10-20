@@ -1,6 +1,6 @@
 
 
-References: [[ Application Definition ]]
+References: [[ Application Definition ]] [Cert Creation](https://github.com/csap-platform/csap-packages/blob/master/csap-package-linux/environment/functions/misc.sh#L63)
 
 ***
 #### CSAP SSL configuration
@@ -55,4 +55,4 @@ cp csap.p12 $csapDefinitionResources
 
 Note that make_keystore is a convenience function that may be exchanged for any equivalent procedure:
 
-https://github.com/csap-platform/csap-packages/blob/master/csap-package-linux/environment/functions/misc.sh
+https://github.com/csap-platform/csap-packages/blob/master/csap-package-linux/environment/functions/misc.sh#L63
