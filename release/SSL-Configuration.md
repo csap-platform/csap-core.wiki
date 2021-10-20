@@ -1,6 +1,8 @@
 
 
-References: [[ Application Definition ]] [Cert Creation](https://github.com/csap-platform/csap-packages/blob/master/csap-package-linux/environment/functions/misc.sh#L63)
+References:                              <span>&nbsp;&nbsp;&nbsp;</span>
+[[ Application Definition ]]             <span>&nbsp;&nbsp;&nbsp;</span> 
+[Cert Creation](https://github.com/csap-platform/csap-packages/blob/master/csap-package-linux/environment/functions/misc.sh#L63)
 
 ***
 #### CSAP SSL configuration
