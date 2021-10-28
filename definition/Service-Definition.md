@@ -58,7 +58,7 @@ Service definitions are shared across all environments and deployments. Specific
 
 * Environment Variables: defined in the CSAP Environment Definitions - specifically the use of configuration maps
 * Service Definition Environment : see below
-* Service Definition Files:  named csap-service.json, they can be placed into the propery folder of the application definition, selectively overriding settings in the definition
+* Service Definition Files:  named csap-service.json, they can be placed into the property folder of the application definition, selectively overriding settings in the definition
 
 
 ---
@@ -348,7 +348,7 @@ the csap installation folder typically /opt/csap/csap-platform. the csap package
 </td>
     
 <td  valign="top">
-primary service definition attributes. the SERVICE working folder, typicall $csapWorking/<service name>; used in service templates. the SERVICE resource fodler; typically $csapFolder/definition/resources/<service name>
+primary service definition attributes. the SERVICE working folder, typicall $csapWorking/<service name>; used in service templates. the SERVICE resource folder; typically $csapFolder/definition/resources/<service name>
 </td></tr>
 
 <!-- ============================================================  -->
@@ -406,8 +406,48 @@ used to locate yaml files based on traversing $resources/$environment. If there 
 </td>
     
 <td  valign="top">
-while it can be used anywhere - typically used for launch url in definition: 
-`url: "$$kubernetes-nodeport?serviceName=$$service-name&path=/"`
+while it can be used anywhere - typically used for launch url in definition using the nodeport of the specified kubernetes service: 
+
+```yaml
+url: "$$kubernetes-nodeport?serviceName=$$service-name&path=/"
+```
+</td></tr>
+
+
+
+
+<!-- ============================================================  -->
+<tr valign=top ><td>
+
+- $$kubernetes-ingress
+
+</td>
+    
+<td  valign="top">
+while it can be used anywhere - typically used for launch url in definition using the specified ingress 
+
+```yaml
+url: "$$kubernetes-ingress?path=/$$service-name/app/kibana#/discover"
+```
+</td></tr>
+
+
+
+
+
+<!-- ============================================================  -->
+<tr valign=top ><td>
+
+- $$kubernetes-pod-ip
+
+</td>
+    
+<td  valign="top">
+while it can be used anywhere - typically used for performing http collections of performance data of a rest endpoint
+
+```yaml
+httpCollectionUrl: "http://$$kubernetes-pod-ip:$$service-primary-port/$$service-name/csap/metrics/micrometers
+```
 </td></tr>
 
 
@@ -416,9 +456,7 @@ while it can be used anywhere - typically used for launch url in definition:
 <tr valign=top ><td>
 
 - $$kubernetes-dashboard
-- $$kubernetes-ingress
 - $$kubernetes-config
-- $$kubernetes-pod-ip
 
 </td>
     
