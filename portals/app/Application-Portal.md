@@ -209,6 +209,23 @@ is provided by the agent service -Dspring.profiles.active=admin. The key compone
     * CSAP packages are typically a simple zip with technology specific configuration files and CSAP consoleApi.sh.
     * During deployment - consoleApi.sh deployFunction() does a wget of the binary.zip
     * enables all console operations for ANY technology
+</td></tr>
+
+
+
+
+<!-- ============================================================  -->
+<tr valign=top><td >
+  <a href="portals/app/servicePortal/deploy-backlog.png"> 
+  <img src="portals/app/servicePortal/deploy-backlog.png" height="200" /> 
+  </a>
+  </td>
+    
+<td>
+
+### Deployment Backlog
+* the deployment backlog view provides access to view/pause/delete deployments. It is particularly useful during host installation, 
+
 
 </td></tr>
 
@@ -626,16 +643,25 @@ Environments can be further customized as desired: landing page trends and real 
 
 <!-- ============================================================  -->
 <tr valign=top><td >
-  <a href="portals/app/editor/serviceEditor.png"> 
-  <img src="portals/app/editor/serviceEditor.png" height="200" /> 
+  <a href="portals/app/editor/service-edit-spec.png"> 
+  <img src="portals/app/editor/service-edit-spec.png" height="200" /> 
   </a>
+  
+  <a href="portals/app/editor/service-edit-form.png"> 
+  <img src="portals/app/editor/service-edit-form.png" height="200" /> 
+  </a>
+  
+  
   </td>
     
 <td>
 
 ### Service Editor Form
 * modify all aspects of service (source location, maven location, alert levels, performance, ....)
+* the default tabs provides direct access to the CSAP specification to edit direct; the remaining tabs provide form based access with hints
 * refer to [[ Service Definition ]]
+
+
 </td></tr>
 
 
