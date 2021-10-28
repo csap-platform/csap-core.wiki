@@ -346,6 +346,11 @@ All views can be navigated to produce kubectl describe and log output where appl
   <a href="portals/kubernetes/nodes.png"> 
   <img src="portals/kubernetes/nodes.png" height="200" /> 
   </a>
+  
+  <a href="portals/kubernetes/node-details.png"> 
+  <img src="portals/kubernetes/node-details.png" height="200" /> 
+  </a>
+  
   </td>
     
 <td>
@@ -354,9 +359,7 @@ All views can be navigated to produce kubectl describe and log output where appl
 * Provides actual consumption (collected every 30s)
 * Includes kubernetes resource requests used to managed workload distribution
 * any alerts or conditions are highlighted
-<a href="portals/kubernetes/node-details.png"> 
-  <img src="portals/kubernetes/node-details.png" height="200" /> 
-  </a>
+
 </td></tr>
 
 <!-- ============================================================  -->
@@ -377,9 +380,17 @@ All views can be navigated to produce kubectl describe and log output where appl
 
 <!-- ============================================================  -->
 <tr valign=top><td >
+
   <a href="portals/kubernetes/pod-namespaces.png"> 
   <img src="portals/kubernetes/pod-namespaces.png" height="200" /> 
   </a>
+  <br>
+  <a href="portals/kubernetes/namespace-csap-logging.png"> 
+	<img src="portals/kubernetes/namespace-csap-logging.png" height="200" /> 
+  </a>
+  
+  
+  
   </td>
     
 <td>
@@ -388,15 +399,12 @@ All views can be navigated to produce kubectl describe and log output where appl
 * shows all namespaces with navigatable pod summary view
 * cross launch to file manager to browse folders
 
-<a href="portals/kubernetes/namespace-csap-logging.png"> 
-  <img src="portals/kubernetes/namespace-csap-logging.png" height="200" /> 
-  </a>
 
 <a href="portals/kubernetes/fluentd.png"> 
-  <img src="portals/kubernetes/fluentd.png" height="200" /> 
+  <img src="portals/kubernetes/fluentd.png" width="200" /> 
   </a>
 <a href="portals/kubernetes/fluentd-details.png"> 
-  <img src="portals/kubernetes/fluentd-details.png" height="200" /> 
+  <img src="portals/kubernetes/fluentd-details.png" width="200" /> 
   </a>
 
 </td></tr>
@@ -406,9 +414,17 @@ All views can be navigated to produce kubectl describe and log output where appl
 
 <!-- ============================================================  -->
 <tr valign=top><td >
+
+
   <a href="portals/kubernetes/events.png"> 
   <img src="portals/kubernetes/events.png" height="200" /> 
   </a>
+<br>
+  <a href="portals/kubernetes/event-details.png"> 
+  <img src="portals/kubernetes/event-details.png" height="200" /> 
+  </a>
+  
+  
   </td>
     
 <td>
@@ -418,9 +434,6 @@ All views can be navigated to produce kubectl describe and log output where appl
 * filter based on severity, etc.
 * view details
 
-<a href="portals/kubernetes/event-details.png"> 
-  <img src="portals/kubernetes/event-details.png" height="200" /> 
-  </a>
   
 </td></tr>
 
@@ -619,9 +632,18 @@ Environments can be further customized as desired: landing page trends and real 
 
 <!-- ============================================================  -->
 <tr valign=top><td >
-  <a href="portals/app/editor/editorTree.png"> 
-  <img src="portals/app/editor/editorTree.png" height="200" /> 
+
+
+  <a href="portals/app/editor/tree-closed.png"> 
+  <img src="portals/app/editor/tree-closed.png" height="200" /> 
   </a>
+
+  <a href="portals/app/editor/tree-open.png"> 
+  <img src="portals/app/editor/tree-open.png" height="200" /> 
+  </a>
+  
+  
+  
   </td>
     
 <td>

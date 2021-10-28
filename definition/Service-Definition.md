@@ -349,7 +349,7 @@ the csap installation folder typically /opt/csap/csap-platform. the csap package
     
 <td  valign="top">
 primary service definition attributes. the SERVICE working folder, typicall $csapWorking/<service name>; used in service templates. the SERVICE resource fodler; typically $csapFolder/definition/resources/<service name>
-</td>
+</td></tr>
 
 <!-- ============================================================  -->
 <tr valign=top ><td>
@@ -362,7 +362,7 @@ primary service definition attributes. the SERVICE working folder, typicall $csa
     
 <td  valign="top">
 docker/kubernetes variables
-</td>
+</td></tr>
 
 
 
@@ -380,7 +380,7 @@ docker/kubernetes variables
     
 <td  valign="top">
 The assigned port for the service; optionally supports +1 to +6 for groupings
-</td>
+</td></tr>
 
 
 
@@ -393,7 +393,8 @@ The assigned port for the service; optionally supports +1 to +6 for groupings
     
 <td  valign="top">
 used to locate yaml files based on traversing $resources/$environment. If there is only a single yaml file - it will be used; otherwise if there is one in the current environment folder, it is used
-</td>
+</td></tr>
+
 
 
 
@@ -401,6 +402,19 @@ used to locate yaml files based on traversing $resources/$environment. If there 
 <tr valign=top ><td>
 
 - $$kubernetes-nodeport
+
+</td>
+    
+<td  valign="top">
+while it can be used anywhere - typically used for launch url in definition: 
+`url: "$$kubernetes-nodeport?serviceName=$$service-name&path=/"`
+</td></tr>
+
+
+
+<!-- ============================================================  -->
+<tr valign=top ><td>
+
 - $$kubernetes-dashboard
 - $$kubernetes-ingress
 - $$kubernetes-config
@@ -410,7 +424,7 @@ used to locate yaml files based on traversing $resources/$environment. If there 
     
 <td  valign="top">
 resolves to kubernetes endpoints. Note that pod-ip will only be resolvable on kubelet hosts
-</td>
+</td></tr>
 
 
 </table>
