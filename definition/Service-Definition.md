@@ -447,7 +447,7 @@ while it can be used anywhere - typically used for performing http collections o
 
 ```yaml
 httpCollectionUrl: 
- "http://$$kubernetes-pod-ip:$$service-primary-port/$$service-name/csap/metrics/micrometers
+ http://$$kubernetes-pod-ip:$$service-primary-port/$$service-name/csap/metrics/micrometers
 ```
 </td></tr>
 
