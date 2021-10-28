@@ -446,7 +446,8 @@ url: "$$kubernetes-ingress?path=/$$service-name/app/kibana#/discover"
 while it can be used anywhere - typically used for performing http collections of performance data of a rest endpoint
 
 ```yaml
-httpCollectionUrl: "http://$$kubernetes-pod-ip:$$service-primary-port/$$service-name/csap/metrics/micrometers
+httpCollectionUrl: 
+ "http://$$kubernetes-pod-ip:$$service-primary-port/$$service-name/csap/metrics/micrometers
 ```
 </td></tr>
 
