@@ -20,7 +20,7 @@
 
 ### Overview
 
-[<img src="portals/app/editor/serviceEditor.png" width="300" align="right"/>](portals/app/editor/serviceEditor.png)
+[<img src="portals/app/editor/service-edit-form.png" width="300" align="right"/>](portals/app/editor/service-edit-form.png)
 
 The CSAP Application Editor enables teams to quickly add, update, and delete all configurable attributes associated with a deployment of a service. Key concepts:
 
