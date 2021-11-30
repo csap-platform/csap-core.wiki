@@ -11,7 +11,7 @@
 [[ Sample Definition ]]     <span>&nbsp;&nbsp;&nbsp;</span>
 
 
-[<img src="definition/images/defFolder.png" width="300" align="right"/>](definition/images/defFolder.png)
+[<img src="portals/app/editor/editor-files.png" width="300" align="right"/>](portals/app/editor/editor-files.png)
 
 
 All aspects of an application are captured in the [[ Application Model ]] and stored on the file system in the definition folder - using git for change management. While all the files can be edited directly - 
