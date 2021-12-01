@@ -8,6 +8,8 @@
 
 ### Contents:
 
+* [ Service Customization ](#service-customization): enables service template reuse across multiple target environments
+
 * [ Template Variables ](#template-variables): used in service definitions to reference other definition attributes
 
 * [ Runtime Variables ](#runtime-variables): used when running service jobs, include csap-api.sh package scripts
@@ -57,7 +59,7 @@ Service templates provide a fully extensible set of deployment targets. Out of t
 Service templates are shared across all environments and deployments. A template is instantiated (Service Instance) by assigning it to a service cluster. Service instances may be customized using:
 
 * Environment Variables: defined in the CSAP Environment Definitions - specifically the use of configuration maps
-* [[ Environment Definition ]] 
+* [[ Environment Definition ]] - including support for importing base environment(s)
 * Service Definition Files:  named csap-service.yaml - the LAST location found will be used
 
 ```yaml
