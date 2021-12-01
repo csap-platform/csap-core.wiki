@@ -392,7 +392,11 @@ The assigned port for the service; optionally supports +1 to +6 for groupings
 </td>
     
 <td  valign="top">
-used to locate yaml files based on traversing $resources/$environment. If there is only a single yaml file - it will be used; otherwise if there is one in the current environment folder, it is used
+used to locate kubernetes deployment files based on traversing $$service-resources. The LAST location found will be used
+- $$service-resources/
+- $$service-resources/common/
+- $$service-resources/base-environment/  (the LAST item listed in imports)
+- $$service-resources/$$csap-environment/
 </td></tr>
 
 
