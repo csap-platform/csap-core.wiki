@@ -60,12 +60,11 @@ Service templates are shared across all environments and deployments. A template
 
 * Environment Variables: defined in the CSAP Environment Definitions - specifically the use of configuration maps
 * [[ Environment Definition ]] - including support for importing base environment(s)
-* Service Definition Files:  named csap-service.yaml - the LAST location found will be used
+* Service Definition Files:  named csap-service.yaml; each line is processed in order shown below. Note only the LAST existing item on each line will be used.
 
 ```yaml
-- $$service-resources/
-- $$service-resources/common/
-- $$service-resources/base-environment/  (the LAST item listed in imports)
+- $$service-resources/, $$service-resources/common/
+- $$service-resources/base-environment/ 
 - $$service-resources/$$csap-environment/
 ```
 
