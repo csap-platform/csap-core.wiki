@@ -54,11 +54,18 @@ Service templates provide a fully extensible set of deployment targets. Out of t
 ---
 
 
-Service definitions are shared across all environments and deployments. Specific service instances may be customized using:
+Service templates are shared across all environments and deployments. A template is instantiated (Service Instance) by assigning it to a service cluster. Service instances may be customized using:
 
 * Environment Variables: defined in the CSAP Environment Definitions - specifically the use of configuration maps
-* Service Definition Environment : see below
-* Service Definition Files:  named csap-service.json, they can be placed into the property folder of the application definition, selectively overriding settings in the definition
+* [[ Environment Definition ]] 
+* Service Definition Files:  named csap-service.yaml - the LAST location found will be used
+
+```yaml
+- $$service-resources/
+- $$service-resources/common/
+- $$service-resources/base-environment/  (the LAST item listed in imports)
+- $$service-resources/$$csap-environment/
+```
 
 
 ---
