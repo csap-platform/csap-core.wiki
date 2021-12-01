@@ -392,8 +392,10 @@ The assigned port for the service; optionally supports +1 to +6 for groupings
 </td>
     
 <td  valign="top">
-```yaml
+
 used to locate kubernetes deployment files based on traversing $$service-resources. The LAST location found will be used
+
+```yaml
 - $$service-resources/
 - $$service-resources/common/
 - $$service-resources/base-environment/  (the LAST item listed in imports)
