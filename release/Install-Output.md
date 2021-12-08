@@ -6,6 +6,7 @@ References:  [[Install Notes]]
 
 * [host with kubernetes](#host-with-kubernetes-master)
 * [master kubelet instance](#kubernetes-master-install)
+* [docker instance](#docker-service)
 
 
 #### Host With Kubernetes Master
@@ -2844,6 +2845,711 @@ __COMPLETED__
 
 
  *** 12:04:59,   December 8  2021 
+
+
+
+```
+
+
+
+
+#### docker service
+
+```shell
+
+
+ csap-dev04	11:58:04 	 December 8 2021 
+
+
+Executing OS command on host csap-dev04:/opt/csap/csap-platform/bin/csap-start.sh_P_
+
+
+
+
+ 12/08/2021 11:58:04  csap@csap-dev04.lab.sensus.net Running: csap-start.sh
+
+                      cli: process_csap_cli_args() parsing parameters
+                JAVA_HOME: '/opt/csap/java/openjdk-11.0.12_7'
+            java -version: 'OpenJDK 64-Bit Server VM 18.9 (build 11.0.12+7, mixed mode)'
+
+* 
+**
+*** 
+**** 
+*****  csap-start.sh: ensuring processes are stopped 
+**** 
+*** 
+** 
+*
+            process check: No existing processes found
+
+________________________________________________________________________________________________________________________
+ 
+wait_for_port_free csap-start.sh: pre start check - waiting for filter: '4243' to not be found in 'ss --numeric --processes'  (--listen) 
+________________________________________________________________________________________________________________________
+
+   attempt 1 of 2: found: '0'
+
+   No remaining instances of '4243'
+           working folder: mkdir: created directory ‘/opt/csap/csap-platform/working/docker’
+                 csap api: checking for /opt/csap/csap-platform/working/docker/csap-api.sh
+               extracting: /opt/csap/csap-platform/packages/docker.zip to /opt/csap/csap-platform/working/docker
+                  scripts:    Found scripts in package, running dos2unix
+              permissions: running chmod -R 755 /opt/csap/csap-platform/working/docker
+                  Loading: csap-api.sh         
+
+________________________________________________________________________________________________________________________
+ 
+No match 'csap-dev04' in neverRemoteHosts: 'csap-dev01,csap-dev02'
+________________________________________________________________________________________________________________________
+
+
+* 
+**
+*** 
+**** 
+*****  CSAP docker package 
+**** 
+*** 
+** 
+*
+            dockerPackage: docker-ce-20.10.6-3.el7
+         dockerCliPackage: docker-ce-cli-1:20.10.6-3.el7
+               dockerRepo: http://media.lab.sensus.net/media/third_party/linux/CentOS/docker-ce.repo
+            dockerStorage: /var/lib/docker     
+      dockerStorageDriver: overlay2            
+              allowRemote: true                
+         neverRemoteHosts: csap-dev01,csap-dev02
+     dockerCommandsScript: root-commands.sh    
+
+________________________________________________________________________________________________________________________
+ 
+api_service_start
+________________________________________________________________________________________________________________________
+
+              backup_file: Backing up /opt/csap/csap-platform/working/docker/configuration to /opt/csap/csap-platform/working/docker/configuration.original
+        service resources: copying '/opt/csap/csap-platform/definition/resources/docker/common'
+‘/opt/csap/csap-platform/definition/resources/docker/common/configuration/daemon.json’ -> ‘/opt/csap/csap-platform/working/docker/configuration/daemon.json’
+‘/opt/csap/csap-platform/definition/resources/docker/common/csap-service.json’ -> ‘/opt/csap/csap-platform/working/docker/csap-service.json’
+‘/opt/csap/csap-platform/definition/resources/docker/common/csap-service.yaml’ -> ‘/opt/csap/csap-platform/working/docker/csap-service.yaml’
+              append_file: Note: specified targetFile '/opt/csap/csap-platform/working/docker/install-variables.sh', does not exist, creating
+           append_file() : line: '# generated file' to file: '/opt/csap/csap-platform/working/docker/install-variables.sh'
+
+________________________________________________________________________________________________________________________
+ 
+'/opt/csap/csap-platform/working/docker/install-variables.sh': 
+# generated file
+#
+export csapUser=csap
+export csapWorkingDir=/opt/csap/csap-platform/working/docker
+export csapPrimaryPort=4243
+export dockerStorage=/var/lib/docker
+export dockerStorageDriver=overlay2
+export allowRemote=true
+export dockerPackage=docker-ce-20.10.6-3.el7
+export dockerCliPackage=docker-ce-cli-1:20.10.6-3.el7
+export dockerRepo=http://media.lab.sensus.net/media/third_party/linux/CentOS/docker-ce.repo
+________________________________________________________________________________________________________________________
+
+Warning - Did not find CSAP_FOLDER env variable, exported as: '/opt/csap/csap-platform'
+
+
+ 12/08/2021 11:58:05  root@csap-dev04.lab.sensus.net Running: csap-deploy-as-root.sh
+
+
+________________________________________________________________________________________________________________________
+ 
+user: 'csap',  script: 'csap-deploy-as-root.sh': 'install',	 dockerStorage: '/var/lib/docker',	  allowRemote: 'true' 
+	 dockerPackage: 'docker-ce-20.10.6-3.el7',	 dockerRepo: 'http://media.lab.sensus.net/media/third_party/linux/CentOS/docker-ce.repo' 
+	 Learn more about docker-ce: https://docs.docker.com/install/linux/docker-ce/centos/
+________________________________________________________________________________________________________________________
+
+package docker-ce-20.10.6-3.el7 is not installed
+
+________________________________________________________________________________________________________________________
+ 
+Starting install of docker-ce-20.10.6-3.el7, ref: 'https://docs.docker.com/install/linux/docker-ce/centos/'
+________________________________________________________________________________________________________________________
+
+              adding repo: http://media.lab.sensus.net/media/third_party/linux/CentOS/docker-ce.repo
+
+
+yum enabled repositories:
+________________________________________________________________________________________________________________________
+ 
+base/7/x86_64                       CentOS-7 - Base              enabled: 10,072
+docker-ce-stable-community/7        Docker CE Stable - x86_64    enabled:    135
+epel/x86_64                         Extra Packages for Enterpris enabled: 13,690
+extras/7/x86_64                     CentOS-7 - Extras            enabled:    500
+updates/7/x86_64                    CentOS-7 - Updates           enabled:  3,187
+________________________________________________________________________________________________________________________
+
+
+
+
+-----------------------    yum installing docker-ce-20.10.6-3.el7 docker-ce-cli-1:20.10.6-3.el7    -----------------------
+Loaded plugins: fastestmirror, remove-with-leaves, versionlock
+Loading mirror speeds from cached hostfile
+ * base: mirror.wdc1.us.leaseweb.net
+ * epel: d2lzkl7pfhq30w.cloudfront.net
+ * extras: www.gtlib.gatech.edu
+ * updates: mirror.atl.genesisadaptive.com
+No package docker-ce-cli-1:20.10.6-3.el7 available.
+Resolving Dependencies
+--> Running transaction check
+---> Package docker-ce.x86_64 3:20.10.6-3.el7 will be installed
+--> Processing Dependency: container-selinux >= 2:2.74 for package: 3:docker-ce-20.10.6-3.el7.x86_64
+--> Processing Dependency: containerd.io >= 1.4.1 for package: 3:docker-ce-20.10.6-3.el7.x86_64
+--> Processing Dependency: docker-ce-cli for package: 3:docker-ce-20.10.6-3.el7.x86_64
+--> Processing Dependency: docker-ce-rootless-extras for package: 3:docker-ce-20.10.6-3.el7.x86_64
+--> Processing Dependency: libcgroup for package: 3:docker-ce-20.10.6-3.el7.x86_64
+--> Running transaction check
+---> Package container-selinux.noarch 2:2.119.2-1.911c772.el7_8 will be installed
+--> Processing Dependency: policycoreutils-python for package: 2:container-selinux-2.119.2-1.911c772.el7_8.noarch
+---> Package containerd.io.x86_64 0:1.4.12-3.1.el7 will be installed
+---> Package docker-ce-cli.x86_64 1:20.10.11-3.el7 will be installed
+--> Processing Dependency: docker-scan-plugin(x86-64) for package: 1:docker-ce-cli-20.10.11-3.el7.x86_64
+---> Package docker-ce-rootless-extras.x86_64 0:20.10.11-3.el7 will be installed
+--> Processing Dependency: fuse-overlayfs >= 0.7 for package: docker-ce-rootless-extras-20.10.11-3.el7.x86_64
+--> Processing Dependency: slirp4netns >= 0.4 for package: docker-ce-rootless-extras-20.10.11-3.el7.x86_64
+---> Package libcgroup.x86_64 0:0.41-21.el7 will be installed
+--> Running transaction check
+---> Package docker-scan-plugin.x86_64 0:0.9.0-3.el7 will be installed
+---> Package fuse-overlayfs.x86_64 0:0.7.2-6.el7_8 will be installed
+--> Processing Dependency: libfuse3.so.3(FUSE_3.2)(64bit) for package: fuse-overlayfs-0.7.2-6.el7_8.x86_64
+--> Processing Dependency: libfuse3.so.3(FUSE_3.0)(64bit) for package: fuse-overlayfs-0.7.2-6.el7_8.x86_64
+--> Processing Dependency: libfuse3.so.3()(64bit) for package: fuse-overlayfs-0.7.2-6.el7_8.x86_64
+---> Package policycoreutils-python.x86_64 0:2.5-34.el7 will be installed
+--> Processing Dependency: setools-libs >= 3.3.8-4 for package: policycoreutils-python-2.5-34.el7.x86_64
+--> Processing Dependency: libsemanage-python >= 2.5-14 for package: policycoreutils-python-2.5-34.el7.x86_64
+--> Processing Dependency: audit-libs-python >= 2.1.3-4 for package: policycoreutils-python-2.5-34.el7.x86_64
+--> Processing Dependency: python-IPy for package: policycoreutils-python-2.5-34.el7.x86_64
+--> Processing Dependency: libqpol.so.1(VERS_1.4)(64bit) for package: policycoreutils-python-2.5-34.el7.x86_64
+--> Processing Dependency: libqpol.so.1(VERS_1.2)(64bit) for package: policycoreutils-python-2.5-34.el7.x86_64
+--> Processing Dependency: libapol.so.4(VERS_4.0)(64bit) for package: policycoreutils-python-2.5-34.el7.x86_64
+--> Processing Dependency: checkpolicy for package: policycoreutils-python-2.5-34.el7.x86_64
+--> Processing Dependency: libqpol.so.1()(64bit) for package: policycoreutils-python-2.5-34.el7.x86_64
+--> Processing Dependency: libapol.so.4()(64bit) for package: policycoreutils-python-2.5-34.el7.x86_64
+---> Package slirp4netns.x86_64 0:0.4.3-4.el7_8 will be installed
+--> Running transaction check
+---> Package audit-libs-python.x86_64 0:2.8.5-4.el7 will be installed
+---> Package checkpolicy.x86_64 0:2.5-8.el7 will be installed
+---> Package fuse3-libs.x86_64 0:3.6.1-4.el7 will be installed
+---> Package libsemanage-python.x86_64 0:2.5-14.el7 will be installed
+---> Package python-IPy.noarch 0:0.75-6.el7 will be installed
+---> Package setools-libs.x86_64 0:3.3.8-4.el7 will be installed
+--> Finished Dependency Resolution
+
+Dependencies Resolved
+
+================================================================================
+ Package             Arch   Version            Repository                  Size
+================================================================================
+Installing:
+ docker-ce           x86_64 3:20.10.6-3.el7    docker-ce-stable-community  27 M
+Installing for dependencies:
+ audit-libs-python   x86_64 2.8.5-4.el7        base                        76 k
+ checkpolicy         x86_64 2.5-8.el7          base                       295 k
+ container-selinux   noarch 2:2.119.2-1.911c772.el7_8
+                                               extras                      40 k
+ containerd.io       x86_64 1.4.12-3.1.el7     docker-ce-stable-community  28 M
+ docker-ce-cli       x86_64 1:20.10.11-3.el7   docker-ce-stable-community  29 M
+ docker-ce-rootless-extras
+                     x86_64 20.10.11-3.el7     docker-ce-stable-community 8.0 M
+ docker-scan-plugin  x86_64 0.9.0-3.el7        docker-ce-stable-community 3.7 M
+ fuse-overlayfs      x86_64 0.7.2-6.el7_8      extras                      54 k
+ fuse3-libs          x86_64 3.6.1-4.el7        extras                      82 k
+ libcgroup           x86_64 0.41-21.el7        base                        66 k
+ libsemanage-python  x86_64 2.5-14.el7         base                       113 k
+ policycoreutils-python
+                     x86_64 2.5-34.el7         base                       457 k
+ python-IPy          noarch 0.75-6.el7         base                        32 k
+ setools-libs        x86_64 3.3.8-4.el7        base                       620 k
+ slirp4netns         x86_64 0.4.3-4.el7_8      extras                      81 k
+
+Transaction Summary
+================================================================================
+Install  1 Package (+15 Dependent packages)
+
+Total download size: 98 M
+Installed size: 401 M
+Downloading packages:
+--------------------------------------------------------------------------------
+Total                                               65 MB/s |  98 MB  00:01     
+Running transaction check
+Running transaction test
+Transaction test succeeded
+Running transaction
+  Installing : docker-scan-plugin-0.9.0-3.el7.x86_64                       1/16 
+  Installing : 1:docker-ce-cli-20.10.11-3.el7.x86_64                       2/16 
+  Installing : libcgroup-0.41-21.el7.x86_64                                3/16 
+  Installing : setools-libs-3.3.8-4.el7.x86_64                             4/16 
+  Installing : audit-libs-python-2.8.5-4.el7.x86_64                        5/16 
+  Installing : checkpolicy-2.5-8.el7.x86_64                                6/16 
+  Installing : python-IPy-0.75-6.el7.noarch                                7/16 
+  Installing : slirp4netns-0.4.3-4.el7_8.x86_64                            8/16 
+  Installing : libsemanage-python-2.5-14.el7.x86_64                        9/16 
+  Installing : policycoreutils-python-2.5-34.el7.x86_64                   10/16 
+  Installing : 2:container-selinux-2.119.2-1.911c772.el7_8.noarch         11/16 
+  Installing : containerd.io-1.4.12-3.1.el7.x86_64                        12/16 
+  Installing : fuse3-libs-3.6.1-4.el7.x86_64                              13/16 
+  Installing : fuse-overlayfs-0.7.2-6.el7_8.x86_64                        14/16 
+  Installing : docker-ce-rootless-extras-20.10.11-3.el7.x86_64            15/16 
+  Installing : 3:docker-ce-20.10.6-3.el7.x86_64                           16/16 
+  Verifying  : 1:docker-ce-cli-20.10.11-3.el7.x86_64                       1/16 
+  Verifying  : docker-scan-plugin-0.9.0-3.el7.x86_64                       2/16 
+  Verifying  : fuse3-libs-3.6.1-4.el7.x86_64                               3/16 
+  Verifying  : fuse-overlayfs-0.7.2-6.el7_8.x86_64                         4/16 
+  Verifying  : libsemanage-python-2.5-14.el7.x86_64                        5/16 
+  Verifying  : 3:docker-ce-20.10.6-3.el7.x86_64                            6/16 
+  Verifying  : slirp4netns-0.4.3-4.el7_8.x86_64                            7/16 
+  Verifying  : 2:container-selinux-2.119.2-1.911c772.el7_8.noarch          8/16 
+  Verifying  : python-IPy-0.75-6.el7.noarch                                9/16 
+  Verifying  : checkpolicy-2.5-8.el7.x86_64                               10/16 
+  Verifying  : docker-ce-rootless-extras-20.10.11-3.el7.x86_64            11/16 
+  Verifying  : policycoreutils-python-2.5-34.el7.x86_64                   12/16 
+  Verifying  : audit-libs-python-2.8.5-4.el7.x86_64                       13/16 
+  Verifying  : setools-libs-3.3.8-4.el7.x86_64                            14/16 
+  Verifying  : containerd.io-1.4.12-3.1.el7.x86_64                        15/16 
+  Verifying  : libcgroup-0.41-21.el7.x86_64                               16/16 
+
+Installed:
+  docker-ce.x86_64 3:20.10.6-3.el7                                              
+
+Dependency Installed:
+  audit-libs-python.x86_64 0:2.8.5-4.el7                                        
+  checkpolicy.x86_64 0:2.5-8.el7                                                
+  container-selinux.noarch 2:2.119.2-1.911c772.el7_8                            
+  containerd.io.x86_64 0:1.4.12-3.1.el7                                         
+  docker-ce-cli.x86_64 1:20.10.11-3.el7                                         
+  docker-ce-rootless-extras.x86_64 0:20.10.11-3.el7                             
+  docker-scan-plugin.x86_64 0:0.9.0-3.el7                                       
+  fuse-overlayfs.x86_64 0:0.7.2-6.el7_8                                         
+  fuse3-libs.x86_64 0:3.6.1-4.el7                                               
+  libcgroup.x86_64 0:0.41-21.el7                                                
+  libsemanage-python.x86_64 0:2.5-14.el7                                        
+  policycoreutils-python.x86_64 0:2.5-34.el7                                    
+  python-IPy.noarch 0:0.75-6.el7                                                
+  setools-libs.x86_64 0:3.3.8-4.el7                                             
+  slirp4netns.x86_64 0:0.4.3-4.el7_8                                            
+
+Complete!
+
+
+yum version lock: 'docker-ce-20.10.6-3.el7 docker-ce-cli-1:20.10.6-3.el7':
+________________________________________________________________________________________________________________________
+ 
+Loaded plugins: fastestmirror, remove-with-leaves, versionlock
+Adding versionlock on: 3:docker-ce-20.10.6-3.el7
+versionlock added: 1
+________________________________________________________________________________________________________________________
+
+
+
+
+--------------------------------    Updating docker settings:'/etc/docker/daemon.json'    --------------------------------
+   Updating /etc/docker/daemon.json with /opt/csap/csap-platform/working/docker/configuration/daemon.json. /etc/docker/daemon.json is being backed up
+   WARNING: Exposing host to remote connections: 'tcp://0.0.0.0:4243'
+      replace_all_in_file: Replacing 1 occurences of '_CSAP_ALLOW_REMOTE_' with 'tcp://0.0.0.0:4243' in '/etc/docker/daemon.json'
+      replace_all_in_file: Replacing 1 occurences of '_CSAP_STORAGE_' with '/var/lib/docker' in '/etc/docker/daemon.json'
+      replace_all_in_file: Replacing 1 occurences of '_CSAP_DRIVER_' with 'overlay2' in '/etc/docker/daemon.json'
+
+
+configuration file: '/etc/docker/daemon.json':
+________________________________________________________________________________________________________________________
+ 
+{
+	"exec-opts": ["native.cgroupdriver=systemd"],
+	
+	"registry-mirrors": [
+		"http://docker.lab.sensus.net"
+	],
+	"insecure-registries": [
+		"sensus-docker.lab.sensus.net",
+		"docker.lab.sensus.net"
+	],
+	"storage-driver": "overlay2",
+	"data-root": "/var/lib/docker",
+	"hosts": [
+		"unix:///var/run/docker.sock",
+		"tcp://0.0.0.0:4243"
+	],
+	"log-driver": "json-file",
+	"log-opts": {
+		"max-size": "30m",
+		"max-file": "1"
+	}
+}
+________________________________________________________________________________________________________________________
+
+
+   Found existing dockerStorage '/var/lib/docker'.
+            configuration:  creating file: '/etc/systemd/system/docker.service.d/docker.conf'
+mkdir: created directory ‘/etc/systemd/system/docker.service.d’
+
+
+configuration: '/etc/systemd/system/docker.service.d/docker.conf':
+________________________________________________________________________________________________________________________
+ 
+[Service]
+ExecStart=
+ExecStart=/usr/bin/dockerd --containerd=/run/containerd/containerd.sock 
+________________________________________________________________________________________________________________________
+
+
+   Creating preserve file: '/var/lib/docker/preserve-over-reinstalls'. Use file manager or run clean to remove
+removed ‘/opt/csap/csap-platform/working/docker/install-variables.sh’
+              append_file: Note: specified targetFile '/opt/csap/csap-platform/working/docker/install-variables.sh', does not exist, creating
+           append_file() : line: '# generated file' to file: '/opt/csap/csap-platform/working/docker/install-variables.sh'
+
+________________________________________________________________________________________________________________________
+ 
+'/opt/csap/csap-platform/working/docker/install-variables.sh': 
+# generated file
+#
+export csapUser=csap
+export csapWorkingDir=/opt/csap/csap-platform/working/docker
+export csapPrimaryPort=4243
+export dockerStorage=/var/lib/docker
+export dockerStorageDriver=overlay2
+export allowRemote=true
+export dockerPackage=docker-ce-20.10.6-3.el7
+export dockerCliPackage=docker-ce-cli-1:20.10.6-3.el7
+export dockerRepo=http://media.lab.sensus.net/media/third_party/linux/CentOS/docker-ce.repo
+________________________________________________________________________________________________________________________
+
+Warning - Did not find CSAP_FOLDER env variable, exported as: '/opt/csap/csap-platform'
+
+
+ 12/08/2021 11:58:49  root@csap-dev04.lab.sensus.net Running: csap-deploy-as-root.sh
+
+
+________________________________________________________________________________________________________________________
+ 
+user: 'csap',  script: 'csap-deploy-as-root.sh': 'start',	 dockerStorage: '/var/lib/docker',	  allowRemote: 'true' 
+	 dockerPackage: 'docker-ce-20.10.6-3.el7',	 dockerRepo: 'http://media.lab.sensus.net/media/third_party/linux/CentOS/docker-ce.repo' 
+	 Learn more about docker-ce: https://docs.docker.com/install/linux/docker-ce/centos/
+________________________________________________________________________________________________________________________
+
+
+________________________________________________________________________________________________________________________
+ 
+starting docker and enabling via systemctl
+________________________________________________________________________________________________________________________
+
+Created symlink from /etc/systemd/system/multi-user.target.wants/docker.service to /usr/lib/systemd/system/docker.service.
+
+________________________________________________________________________________________________________________________
+ 
+systemctl status docker.service
+________________________________________________________________________________________________________________________
+
+● docker.service - Docker Application Container Engine
+   Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled; vendor preset: disabled)
+  Drop-In: /etc/systemd/system/docker.service.d
+           └─docker.conf
+   Active: active (running) since Wed 2021-12-08 11:59:06 EST; 3s ago
+     Docs: https://docs.docker.com
+ Main PID: 28868 (dockerd)
+   CGroup: /system.slice/docker.service
+           └─28868 /usr/bin/dockerd --containerd=/run/containerd/containerd.sock
+
+Dec 08 11:59:06 csap-dev04.lab.sensus.net dockerd[28868]: time="2021-12-08T11:59:06.017543214-05:00" level=info msg="ccResolverWrapper: sending update to cc: {[{unix:///run/containerd/containerd.sock  <nil> 0 <nil>}] <nil> <nil>}" module=grpc
+Dec 08 11:59:06 csap-dev04.lab.sensus.net dockerd[28868]: time="2021-12-08T11:59:06.017552481-05:00" level=info msg="ClientConn switching balancer to \"pick_first\"" module=grpc
+Dec 08 11:59:06 csap-dev04.lab.sensus.net dockerd[28868]: time="2021-12-08T11:59:06.037874256-05:00" level=info msg="Loading containers: start."
+Dec 08 11:59:06 csap-dev04.lab.sensus.net dockerd[28868]: time="2021-12-08T11:59:06.105090793-05:00" level=info msg="Default bridge (docker0) is assigned with an IP address 172.17.0.0/16. Daemon option --bip can be used to set a preferred IP address"
+Dec 08 11:59:06 csap-dev04.lab.sensus.net dockerd[28868]: time="2021-12-08T11:59:06.139478669-05:00" level=info msg="Loading containers: done."
+Dec 08 11:59:06 csap-dev04.lab.sensus.net dockerd[28868]: time="2021-12-08T11:59:06.163508380-05:00" level=info msg="Docker daemon" commit=8728dd2 graphdriver(s)=overlay2 version=20.10.6
+Dec 08 11:59:06 csap-dev04.lab.sensus.net dockerd[28868]: time="2021-12-08T11:59:06.163650035-05:00" level=info msg="Daemon has completed initialization"
+Dec 08 11:59:06 csap-dev04.lab.sensus.net systemd[1]: Started Docker Application Container Engine.
+Dec 08 11:59:06 csap-dev04.lab.sensus.net dockerd[28868]: time="2021-12-08T11:59:06.199792819-05:00" level=info msg="API listen on /var/run/docker.sock"
+Dec 08 11:59:06 csap-dev04.lab.sensus.net dockerd[28868]: time="2021-12-08T11:59:06.203931873-05:00" level=info msg="API listen on [::]:4243"
+   Creating configuration shortcuts in /opt/csap/csap-platform/working/docker/docker-os-references
+              /etc/docker: linked: link-etc-docker
+          /var/lib/docker: linked: link-var-lib-docker
+   Prepending docker version to package version
+   Renaming version folder: /opt/csap/csap-platform/working/docker/version/21.10 to 20.10.11--21.10
+‘/opt/csap/csap-platform/working/docker/version/21.10’ -> ‘/opt/csap/csap-platform/working/docker/version/20.10.11--21.10’
+
+________________________________________________________________________________________________________________________
+ 
+post_start_status_check - id uid=1000(csap) gid=1000(csap) groups=1000(csap),993(docker) context=system_u:system_r:unconfined_service_t:s0
+________________________________________________________________________________________________________________________
+
+
+
+ 12/08/2021 11:59:09  csap@csap-dev04.lab.sensus.net Running: csap-start.sh
+
+                      cli: process_csap_cli_args() parsing parameters
+                JAVA_HOME: '/opt/csap/java/openjdk-11.0.12_7'
+            java -version: 'OpenJDK 64-Bit Server VM 18.9 (build 11.0.12+7, mixed mode)'
+
+________________________________________________________________________________________________________________________
+ 
+uncomment the tests to run
+________________________________________________________________________________________________________________________
+
+   
+
+
+
+
+
+________________________________________________________________________________________________________________________
+ 
+status_tests
+________________________________________________________________________________________________________________________
+
+WARNING: API is accessible on http://0.0.0.0:4243 without encryption.
+         Access to the remote API is equivalent to root access on the host. Refer
+         to the 'Docker daemon attack surface' section in the documentation for
+         more information: https://docs.docker.com/go/attack-surface/
+
+
+docker info:
+________________________________________________________________________________________________________________________
+ 
+Client:
+ Context:    default
+ Debug Mode: false
+ Plugins:
+  app: Docker App (Docker Inc., v0.9.1-beta3)
+  buildx: Build with BuildKit (Docker Inc., v0.6.3-docker)
+  scan: Docker Scan (Docker Inc., v0.9.0)
+
+Server:
+ Containers: 0
+  Running: 0
+  Paused: 0
+  Stopped: 0
+ Images: 0
+ Server Version: 20.10.6
+ Storage Driver: overlay2
+  Backing Filesystem: extfs
+  Supports d_type: true
+  Native Overlay Diff: true
+  userxattr: false
+ Logging Driver: json-file
+ Cgroup Driver: systemd
+ Cgroup Version: 1
+ Plugins:
+  Volume: local
+  Network: bridge host ipvlan macvlan null overlay
+  Log: awslogs fluentd gcplogs gelf journald json-file local logentries splunk syslog
+ Swarm: inactive
+ Runtimes: io.containerd.runc.v2 io.containerd.runtime.v1.linux runc
+ Default Runtime: runc
+ Init Binary: docker-init
+ containerd version: 7b11cfaabd73bb80907dd23182b9347b4245eb5d
+ runc version: v1.0.2-0-g52b36a2
+ init version: de40ad0
+ Security Options:
+  seccomp
+   Profile: default
+ Kernel Version: 3.10.0-1127.19.1.el7.x86_64
+ Operating System: CentOS Linux 7 (Core)
+ OSType: linux
+ Architecture: x86_64
+ CPUs: 16
+ Total Memory: 31.26GiB
+ Name: csap-dev04.lab.sensus.net
+ ID: QDIU:FV74:PAWF:TVV7:ZDES:MA5L:GG2G:RTAU:V3WM:NQEF:JMT4:SOEA
+ Docker Root Dir: /var/lib/docker
+ Debug Mode: false
+ Registry: https://index.docker.io/v1/
+ Labels:
+ Experimental: false
+ Insecure Registries:
+  docker.lab.sensus.net
+  sensus-docker.lab.sensus.net
+  127.0.0.0/8
+ Registry Mirrors:
+  http://docker.lab.sensus.net/
+ Live Restore Enabled: false
+________________________________________________________________________________________________________________________
+
+
+
+
+docker ps:
+________________________________________________________________________________________________________________________
+ 
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+________________________________________________________________________________________________________________________
+
+
+   
+
+
+
+
+
+________________________________________________________________________________________________________________________
+ 
+runtime tests
+________________________________________________________________________________________________________________________
+
+
+
+docker network create --driver bridge verify_bridge:
+________________________________________________________________________________________________________________________
+ 
+306814d211cf7b08fcd8ef77068780b9ad278b7320099c405aebe5244e743c1a
+________________________________________________________________________________________________________________________
+
+
+Unable to find image 'nginx:1.21.3' locally
+1.21.3: Pulling from library/nginx
+b380bbd43752: Pulling fs layer
+fca7e12d1754: Pulling fs layer
+745ab57616cb: Pulling fs layer
+a4723e260b6f: Pulling fs layer
+1c84ebdff681: Pulling fs layer
+858292fd2e56: Pulling fs layer
+a4723e260b6f: Waiting
+1c84ebdff681: Waiting
+858292fd2e56: Waiting
+745ab57616cb: Verifying Checksum
+745ab57616cb: Download complete
+a4723e260b6f: Verifying Checksum
+a4723e260b6f: Download complete
+1c84ebdff681: Verifying Checksum
+1c84ebdff681: Download complete
+858292fd2e56: Download complete
+fca7e12d1754: Verifying Checksum
+fca7e12d1754: Download complete
+b380bbd43752: Verifying Checksum
+b380bbd43752: Download complete
+b380bbd43752: Pull complete
+fca7e12d1754: Pull complete
+745ab57616cb: Pull complete
+a4723e260b6f: Pull complete
+1c84ebdff681: Pull complete
+858292fd2e56: Pull complete
+Digest: sha256:644a70516a26004c97d0d85c7fe1d0c3a67ea8ab7ddf4aff193d9f301670cf36
+Status: Downloaded newer image for nginx:1.21.3
+
+
+docker run --detach --name verify-nginx --publish=6080:80 --network=verify_bridge nginx:1.21.3:
+________________________________________________________________________________________________________________________
+ 
+9af1235169e7bbec1f7ae5f13cb317080937c4794f03399c5b3e588aec16e1b5
+________________________________________________________________________________________________________________________
+
+
+
+
+docker ps:
+________________________________________________________________________________________________________________________
+ 
+CONTAINER ID   IMAGE          COMMAND                  CREATED        STATUS                  PORTS                                   NAMES
+9af1235169e7   nginx:1.21.3   "/docker-entrypoint.…"   1 second ago   Up Less than a second   0.0.0.0:6080->80/tcp, :::6080->80/tcp   verify-nginx
+________________________________________________________________________________________________________________________
+
+
+
+
+nginx response with most html stripped:  'curl csap-dev04.lab.sensus.net:6080/':
+________________________________________________________________________________________________________________________
+ 
+
+
+
+Welcome to nginx!
+If you see this page, the nginx web server is successfully installed and
+working. Further configuration is required.
+
+For online documentation and support please refer to
+nginx.org.
+Commercial support is available at
+nginx.com.
+
+Thank you for using nginx.
+________________________________________________________________________________________________________________________
+
+
+
+________________________________________________________________________________________________________________________
+ 
+SUCCESS: Found expected log message: Welcome to nginx!
+________________________________________________________________________________________________________________________
+
+2021/12/08 16:59:21 [notice] 1#1: using the "epoll" event method
+2021/12/08 16:59:21 [notice] 1#1: nginx/1.21.3
+2021/12/08 16:59:21 [notice] 1#1: built by gcc 8.3.0 (Debian 8.3.0-6) 
+2021/12/08 16:59:21 [notice] 1#1: OS: Linux 3.10.0-1127.19.1.el7.x86_64
+2021/12/08 16:59:21 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2021/12/08 16:59:21 [notice] 1#1: start worker processes
+2021/12/08 16:59:21 [notice] 1#1: start worker process 32
+2021/12/08 16:59:21 [notice] 1#1: start worker process 33
+2021/12/08 16:59:21 [notice] 1#1: start worker process 34
+2021/12/08 16:59:21 [notice] 1#1: start worker process 35
+2021/12/08 16:59:21 [notice] 1#1: start worker process 36
+2021/12/08 16:59:21 [notice] 1#1: start worker process 37
+2021/12/08 16:59:21 [notice] 1#1: start worker process 38
+2021/12/08 16:59:21 [notice] 1#1: start worker process 39
+2021/12/08 16:59:21 [notice] 1#1: start worker process 40
+2021/12/08 16:59:21 [notice] 1#1: start worker process 41
+2021/12/08 16:59:21 [notice] 1#1: start worker process 42
+2021/12/08 16:59:21 [notice] 1#1: start worker process 43
+2021/12/08 16:59:21 [notice] 1#1: start worker process 44
+2021/12/08 16:59:21 [notice] 1#1: start worker process 45
+2021/12/08 16:59:21 [notice] 1#1: start worker process 46
+2021/12/08 16:59:21 [notice] 1#1: start worker process 47
+
+
+docker logs verify-nginx:
+________________________________________________________________________________________________________________________
+ 
+/docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+/docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+/docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+10-listen-on-ipv6-by-default.sh: info: Getting the checksum of /etc/nginx/conf.d/default.conf
+10-listen-on-ipv6-by-default.sh: info: Enabled listen on IPv6 in /etc/nginx/conf.d/default.conf
+/docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+/docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+/docker-entrypoint.sh: Configuration complete; ready for start up
+172.18.0.1 - - [08/Dec/2021:16:59:21 +0000] "GET / HTTP/1.1" 200 615 "-" "curl/7.29.0" "-"
+________________________________________________________________________________________________________________________
+
+
+
+
+docker rm --force verify-nginx:
+________________________________________________________________________________________________________________________
+ 
+verify-nginx
+________________________________________________________________________________________________________________________
+
+
+
+
+docker network rm  verify_bridge:
+________________________________________________________________________________________________________________________
+ 
+verify_bridge
+________________________________________________________________________________________________________________________
+
+
+
+________________________________________________________________________________________________________________________
+ 
+'csap' is a member of docker group:
+________________________________________________________________________________________________________________________
+
+   ...
+
+________________________________________________________________________________________________________________________
+ 
+Flag to exit read loop in AdminController.java XXXYYYZZZ_AdminController
+
+
+
+
+__COMPLETED__
+
+
+ *** 11:59:22,   December 8  2021 
 
 
 
