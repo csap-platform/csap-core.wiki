@@ -87,6 +87,24 @@ Application Editor: Creating services and Clusters
 
 <!-- ============================================================  -->
 <tr valign=top><td>
+CSAP Installation
+- using [docker demo](https://github.com/csap-platform/csap-core/wiki/Docker-Images#demo-image)
+- installer templates include data center in a box templates (DCIB): ldap, nfs, git
+</td>
+    
+<td>
+27 min
+</td>
+
+<td>
+<a href="https://youtu.be/QSX4l7PNW1M">https://youtu.be/QSX4l7PNW1M</a>
+</td>
+
+</tr>
+
+
+<!-- ============================================================  -->
+<tr valign=top><td>
 Host Install
 - default definition
 - single node kubernetes cluster
