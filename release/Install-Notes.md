@@ -20,8 +20,8 @@ or at any time thereafter - to manage site specific data such as Identity Integr
 ***
 
 csap-host-*.zip may either be:
-- downloaded via [docker installer](https://github.com/csap-platform/csap-core/wiki/Docker-Images#installer-image)
-- installed via [docker demo](https://github.com/csap-platform/csap-core/wiki/Docker-Images#demo-image)
+- downloaded via [docker installer](https://github.com/csap-platform/csap-core/wiki/Docker-Images#installer-image): install commands are run using a ssh terminal
+- installed via [docker demo](https://github.com/csap-platform/csap-core/wiki/Docker-Images#demo-image): install commands are run using a browser window
 
 > the csap demo image may be used to install multiple hosts concurrently, including predefined [[Csap Autoplay]] templates for 
 > quick start installs (such as fully configured kubernetes clusters)
