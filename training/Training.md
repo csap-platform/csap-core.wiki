@@ -88,8 +88,10 @@ Application Editor: Creating services and Clusters
 <!-- ============================================================  -->
 <tr valign=top><td>
 CSAP Installation
-- using [docker demo](https://github.com/csap-platform/csap-core/wiki/Docker-Images#demo-image)
 - installer templates include data center in a box templates (DCIB): ldap, nfs, git
+
+using [docker demo](https://github.com/csap-platform/csap-core/wiki/Docker-Images#demo-image)
+
 </td>
     
 <td>
