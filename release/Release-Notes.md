@@ -10,6 +10,31 @@
 ### CSAP  21.11
 ***
 
+### Artifacts:
+- installer: csap-host-21.11.zip
+- components:  csap-core-service:21.11:jar
+- available from: [[Docker Images]]
+
+### Summary
+
+- [[ Service Definition ]] 
+  - extended support for resource loading
+  - base environments are now included in resource definition (csap-service.yaml and kubernetes.yaml)
+  
+- Kubernetes
+  - Helm support extended to both application definition, and host dashboard
+  - helm adhoc support (view/add/update)
+  
+- User Interface
+  - Themes: open source views defined
+  - Service Readmes now available via deployment/service views
+  - Deployment / Services View includes instance alerts (can be hidden)
+  - installer templates include data center in a box templates (DCIB): ldap, nfs, git
+  - help menu revised with latest section notes
+  - CLI Runner integrated OS Explorer
+  - Container File System browser updated to detect namespace and container names
+
+
 
 ***
 ### CSAP  21.08
