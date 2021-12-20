@@ -8,16 +8,20 @@ References: [[New Application Setup]], [[Csap Autoplay]], [[SSL Configuration]],
 The CSAP Command Runner includes a csap-host-install.sh template that enables the setup and install of new applications. 
 
 CSAP installs require:
-- csap-host-yy.mm.zip: download via [docker installer](https://github.com/csap-platform/csap-core/wiki/Docker-Images#installer)  
+- csap-host-yy.mm.zip 
 - optional: an application definition zip file
 
-[[Csap Autoplay]] enables declarative installation templates. These can be run either as part of the install, or at any time thereafter - to manage site specific data
-such as Identity Integration (LDAP, AD), host names, service configuration, etc.
+[[Csap Autoplay]] enables declarative installation templates. These can be run either as part of the install, 
+or at any time thereafter - to manage site specific data such as Identity Integration (LDAP, AD), host names, service configuration, etc.
 
 
 ***
-### Examples
+#### Getting Started 
 ***
+
+csap-host-21.11.zip may either be:
+- downloaded via [docker installer](https://github.com/csap-platform/csap-core/wiki/Docker-Images#installer-image)
+- installed via [https://github.com/csap-platform/csap-core/wiki/Docker-Images#demo-image]
 
 
 ### install via ssh
