@@ -16,6 +16,9 @@
 - available from: [[Docker Images]]
 
 ### Summary
+- [[ Install Notes]]
+  - installer templates include data center in a box templates (DCIB): ldap, nfs, git
+  - refer to [[ Training ]] screencasts
 
 - [[ Service Definition ]] 
   - extended support for resource loading
@@ -29,7 +32,6 @@
   - Themes: open source views defined
   - Service Readmes now available via deployment/service views
   - Deployment / Services View includes instance alerts (can be hidden)
-  - installer templates include data center in a box templates (DCIB): ldap, nfs, git
   - help menu revised with latest section notes
   - CLI Runner integrated OS Explorer
   - Container File System browser updated to detect namespace and container names
