@@ -19,10 +19,14 @@ or at any time thereafter - to manage site specific data such as Identity Integr
 #### Getting Started 
 ***
 
-csap-host-21.11.zip may either be:
+csap-host-*.zip may either be:
 - downloaded via [docker installer](https://github.com/csap-platform/csap-core/wiki/Docker-Images#installer-image)
-- installed via [https://github.com/csap-platform/csap-core/wiki/Docker-Images#demo-image]
+- installed via [docker demo](https://github.com/csap-platform/csap-core/wiki/Docker-Images#demo-image)
 
+> the csap demo image may be used to install multiple hosts concurrently, including predefined [[Csap Autoplay]] templates for 
+> quick start installs (such as fully configured kubernetes clusters)
+
+Recommended: review the installation screencasts in the [[Training]] section
 
 ### install via ssh
 Typically **ONLY the first host in a data center is installed via ssh**. All remaining hosts - even new clusters -  can be created using the CSAP Command Runner.
