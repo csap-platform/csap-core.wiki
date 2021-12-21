@@ -22,15 +22,15 @@ CSAP Screencasts: [csap tutorials @ youtube](https://www.youtube.com/playlist?li
 
 <!-- ============================================================  -->
 <tr valign=top><td>
-Overview and key concepts
+CSAP Portals Introduction, CSAP Concepts
 </td>
     
 <td>
-8 min
+18 min
 </td>
 
 <td>
-<a href="https://www.youtube.com/watch?v=HtRmYJYxT3o">https://www.youtube.com/watch?v=HtRmYJYxT3o</a>
+<a href="https://www.youtube.com/watch?v=UpLRZvcQGyI">https://www.youtube.com/watch?v=UpLRZvcQGyI</a>
 </td>
 
 </tr>
