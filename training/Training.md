@@ -36,6 +36,21 @@ CSAP Portals Introduction, CSAP Concepts
 </tr>
 
 
+
+<!-- ============================================================  -->
+<tr valign=top><td>
+CSAP Spring Boot Integration: including configuration, deployment, performance
+</td>
+    
+<td>
+23 min
+</td>
+
+<td>
+<a href="https://www.youtube.com/watch?v=JwO82eqqymw">https://www.youtube.com/watch?v=JwO82eqqymw</a>
+</td>
+
+
 <!-- ============================================================  -->
 <tr valign=top><td>
 Management Portal Demo
@@ -47,20 +62,6 @@ Management Portal Demo
 
 <td>
 <a href="https://www.youtube.com/watch?v=akF-mSgffr8">https://www.youtube.com/watch?v=akF-mSgffr8</a>
-</td>
-
-
-<!-- ============================================================  -->
-<tr valign=top><td>
-CSAP Spring Boot Integration: including configuration, deployment, performance
-</td>
-    
-<td>
-18 min
-</td>
-
-<td>
-<a href="https://www.youtube.com/watch?v=JwO82eqqymw">https://www.youtube.com/watch?v=JwO82eqqymw</a>
 </td>
 
 
