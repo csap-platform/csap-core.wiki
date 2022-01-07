@@ -53,6 +53,20 @@ CSAP Spring Boot Integration: including configuration, deployment, performance
 
 <!-- ============================================================  -->
 <tr valign=top><td>
+CSAP Container Integration: including configuration of both docker and docker services, deployment, performance
+</td>
+    
+<td>
+14 min
+</td>
+
+<td>
+<a href="https://www.youtube.com/watch?v=urzK75TaWzg">https://www.youtube.com/watch?v=urzK75TaWzg</a>
+</td>
+
+
+<!-- ============================================================  -->
+<tr valign=top><td>
 Management Portal Demo
 </td>
     
