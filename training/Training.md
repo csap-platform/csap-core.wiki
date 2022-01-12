@@ -30,7 +30,7 @@ CSAP Portals Introduction, CSAP Concepts
 </td>
 
 <td>
-<a href="https://www.youtube.com/watch?v=UpLRZvcQGyI">https://www.youtube.com/watch?v=UpLRZvcQGyI</a>
+<a href="https://www.youtube.com/watch?v=_FBQIV3s28s">https://www.youtube.com/watch?v=_FBQIV3s28s</a>
 </td>
 
 </tr>
