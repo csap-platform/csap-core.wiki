@@ -67,6 +67,22 @@ CSAP Container Integration: including configuration of both docker and docker se
 
 <!-- ============================================================  -->
 <tr valign=top><td>
+CSAP Kubernetes Integration: including configuration of both kubernetes and kubernetes services, including helm
+</td>
+    
+<td>
+22 min
+</td>
+
+<td>
+<a href="https://www.youtube.com/watch?v=j1ZKW-O1QkA">https://www.youtube.com/watch?v=j1ZKW-O1QkA</a>
+</td>
+
+
+
+
+<!-- ============================================================  -->
+<tr valign=top><td>
 Management Portal Demo
 </td>
     
