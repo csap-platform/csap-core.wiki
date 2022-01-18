@@ -91,7 +91,7 @@ Management Portal Demo
 </td>
 
 <td>
-<a href="https://www.youtube.com/watch?v=akF-mSgffr8">https://www.youtube.com/watch?v=akF-mSgffr8</a>
+<a href="https://www.youtube.com/watch?v=3d_6gpqpsM0">https://www.youtube.com/watch?v=3d_6gpqpsM0</a>
 </td>
 
 
