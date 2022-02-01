@@ -54,13 +54,19 @@ New csap application workflow:
 #### Host Configuration
 ***
 
-- latest supported linux listed here: [[VirtualBox]]
-  - depending on application needs, general purpose: 16 cpu cores, 32gb memory
+OS:
+- latest supported [linux distribution](https://github.com/csap-platform/csap-core/wiki/VirtualBox#download-linux-distribution)
+> It is strongly recommended to install using a *minimal* profile to minimize conflicts with the dependency requirements of the application
 
+Physical:
+- depending on application needs, general purpose: 16 cpu cores, 32gb memory
+  
 - disk: /var (10g), /var/lib/docker(ext4 - 70g) , /var/lib/kubelet(ext4 - 30g), /opt(ext4 - 25g)
 
 - xfs usage note (kubernetes&docker)
   - to use xfs, use:  mkfs.xfs -n ftype=1 ; refer to required configuration: https://docs.docker.com/storage/storagedriver/overlayfs-driver/
+  
+
 
 
 
