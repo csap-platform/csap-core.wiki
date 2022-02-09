@@ -15,12 +15,8 @@
 - available from: [[Docker Images]]
 
 ### Summary
-- new  [[ Training ]] screen casts
 
-- [[ Service Definition ]] 
-  - extended support for resource loading
-  - base environments are now included in resource definition (csap-service.yaml and kubernetes.yaml)
-  
+- updated  [[ Training ]],  updated  [[ Application Portal ]]  
 
 - Dependencies
   - Kubernetes 1.23.x : https://kubernetes.io/blog/2021/12/07/kubernetes-1-23-release-announcement/
