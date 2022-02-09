@@ -1,5 +1,37 @@
 
 
+<!-- ============================================================  -->
+<!-- ============    Release            =========================  -->
+<!-- ============================================================  -->
+
+
+***
+### CSAP  22.01
+***
+
+### Artifacts:
+- installer: csap-host-22.01.zip
+- components:  csap-core-service:22.01:jar
+- available from: [[Docker Images]]
+
+### Summary
+- new  [[ Training ]] screen casts
+
+- [[ Service Definition ]] 
+  - extended support for resource loading
+  - base environments are now included in resource definition (csap-service.yaml and kubernetes.yaml)
+  
+
+- Dependencies
+  - Kubernetes 1.23.x : https://kubernetes.io/blog/2021/12/07/kubernetes-1-23-release-announcement/
+    - calico 3.22:  https://projectcalico.docs.tigera.io/archive/v3.22/release-notes/
+    - ingress 1.1.1: https://github.com/kubernetes/ingress-nginx/blob/main/Changelog.md 
+  - docker 20.10.12: https://docs.docker.com/engine/release-notes/ 
+  - java 17.02:  http://jdk.java.net/17/ 
+  - httpd 2.4.51: https://dlcdn.apache.org//httpd/CHANGES_2.4
+  - springboot: https://github.com/spring-projects/spring-boot/releases/tag/v2.6.2  
+
+
 
 <!-- ============================================================  -->
 <!-- ============    Release            =========================  -->
@@ -35,6 +67,12 @@
   - help menu revised with latest section notes
   - CLI Runner integrated OS Explorer
   - Container File System browser updated to detect namespace and container names
+
+
+
+<!-- ============================================================  -->
+<!-- ============    Release            =========================  -->
+<!-- ============================================================  -->
 
 
 

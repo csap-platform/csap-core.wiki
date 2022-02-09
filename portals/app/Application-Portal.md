@@ -199,6 +199,9 @@ is provided by the agent service -Dspring.profiles.active=admin. The key compone
   <a href="portals/app/servicePortal/deploy.png"> 
   <img src="portals/app/servicePortal/deploy.png" height="200" /> 
   </a>
+  <a href="portals/app/servicePortal/deploy-kubernetes.png"> 
+  <img src="portals/app/servicePortal/deploy-kubernetes.png" height="200" /> 
+  </a>
   </td>
     
 <td>

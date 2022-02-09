@@ -91,6 +91,24 @@ The csap host portal provides the same functions as the [[Application Portal]] .
 
 <!-- ============================================================  -->
 <tr><td >
+	<a href="portals/host/dash/service-live.png"> 
+	<img src="portals/host/dash/service-live" height="200" /> 
+	</a>
+	</td>
+    
+<td>
+
+### Service Live
+* provides a realtime performance view of SpringBoot jvms when [[CsapMicroMeter]] is included
+* graphs may be launched to view progression of data.
+</td></tr>
+
+
+
+
+
+<!-- ============================================================  -->
+<tr><td >
 	<a href="portals/host/dash/process.png"> 
 	<img src="portals/host/dash/process.png" height="200" /> 
 	</a>
