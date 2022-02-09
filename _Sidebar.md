@@ -9,8 +9,8 @@
   * [[ Application Packages ]]
 
 * [[Management Portals]]
-  * [[ Host Portal ]]  
   * [[ Application Portal ]]
+  * [[ Host Portal ]]  
   * [[ Analytics Portal ]]
  
 * [[Performance]]
