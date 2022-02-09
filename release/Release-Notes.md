@@ -16,7 +16,7 @@
 
 ### Summary
 
-- updated  [[ Training ]],  updated  [[ Application Portal ]]  
+- updated  [[ Training ]] <span>&nbsp;&nbsp;&nbsp;</span>  [[ Application Portal ]]  
 
 - Dependencies
   - Kubernetes 1.23.x : https://kubernetes.io/blog/2021/12/07/kubernetes-1-23-release-announcement/
