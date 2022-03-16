@@ -92,7 +92,7 @@ The csap host portal provides the same functions as the [[Application Portal]] .
 <!-- ============================================================  -->
 <tr><td >
 	<a href="portals/host/dash/service-live.png"> 
-	<img src="portals/host/dash/service-live" height="200" /> 
+	<img src="portals/host/dash/service-live.png" height="200" /> 
 	</a>
 	</td>
     
