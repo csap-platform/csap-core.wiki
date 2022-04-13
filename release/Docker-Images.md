@@ -31,7 +31,7 @@ The demo image entrypoint will first run the install, then starts the agent on p
 echo default credentials: csap / csap
 
 myHostName=$(hostname --long) ;
-if [ $? != 0 ]; then echo assuming osx ; myHostName=$(hostname -f) ; fi ;
+if [ $? != 0 ]; then echo assuming osx ; myHostName=$(hostname -f).local ; fi ;
 
 docker run \
 	--rm \
